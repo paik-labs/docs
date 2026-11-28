@@ -88,6 +88,7 @@ LINA se nejdřív podívá do Jiry, jestli tam není ticket, který založila pr
 - Pokud Jira první pokus odmítla (a řekla proč), LINA ticket založí hned. Pokud Jira jasně neodpověděla — byla přetížená, nedostupná, nebo se zakládání přerušilo — možná ticket přece jen založila: LINA ho pak hledá až 15 minut po pokusu a požádá vás, ať to zkusíte potom.
 - Má-li Jira takových ticketů víc, LINA nepozná, který se počítá: vyřaďte záznam z brány, nebo přesto pokračujte.
 - Tickety procesů spuštěných před touto funkcí značku nemají: ty jde jen vyřadit z brány.
+- Ve výjimečném případě může přesto vzniknout druhý ticket: když ho Jira při prvním pokusu založila, ale ani po čtvrthodině ho hledání nevrací. Najdete-li dva, nadbytečný v Jiře uzavřete — nebo místo **Založit znovu** záznam vyřaďte z brány a ticket založte ručně.
 
 ## Předčasné ukončení procesu
 

@@ -88,6 +88,7 @@ LINA first looks in Jira for a ticket this very action created on this visit of 
 - If Jira refused the first attempt (it said why), LINA creates the ticket right away. If Jira did not answer clearly — busy, down, or the creation was interrupted — it may have created the ticket after all: LINA then looks for it only 15 minutes after the attempt, and asks you to try again then.
 - If Jira holds more than one such ticket, LINA cannot tell which one counts: remove the entry from the gate, or continue anyway.
 - Tickets of processes started before this feature carry no such mark: you can only remove them from the gate.
+- In a rare case LINA can still create a second ticket: when Jira did create the first one but, even a quarter of an hour later, does not return it when searched. If you find two, close the extra one in Jira — or, instead of **Create again**, remove the entry from the gate and create the ticket by hand.
 
 ## End the process early
 
