@@ -10,7 +10,7 @@ A process creates its Jira tickets as the *service account* its template names, 
 - Empty list: templates have no service account and LINA creates the tickets.
 - Only Confluence admins can set a template's service account.
 
-Why a service account: tickets then show a real reporter, and the account's Jira permissions decide where tickets may be created. A template whose account is removed from the list cannot be published until it chooses another one.
+Why a service account: tickets then show a real reporter, and the account's Jira permissions decide where tickets may be created. A template whose account is removed from the list cannot be published or started — by a person or by a start rule — until it chooses another one. Processes already running finish as they started.
 
 ## Templates in spaces
 
@@ -19,6 +19,6 @@ Why a service account: tickets then show a real reporter, and the account's Jira
 
 ## Pages purged from the trash
 
-A page in the trash ends its process; the history stays. Once the page is purged from the trash, LINA deletes the process and its history after the time set in **Keep the process and its history for** — from **nothing — delete at once** to 12 months (default). LINA checks weekly.
+A page in the trash ends its process; the history stays. Once the page is purged from the trash, LINA deletes the process and its history after the time set in **Keep the process and its history for** — from **nothing — delete at once** to 12 months (default). LINA checks weekly, and asks Confluence once more right before deleting — a page restored meanwhile keeps its history. With **nothing — delete at once**, a page restored under a parent page LINA cannot see may still lose its history, because LINA cannot tell it from a purged page.
 
 Click **Save**.

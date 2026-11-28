@@ -8,7 +8,7 @@ Personal spaces have no LINA settings; the defaults apply.
 
 ## When is a ticket done?
 
-A Condition or End that waits for tickets lets the document go on once every required ticket is in one of the Jira *status categories* ticked here: **To Do**, **In Progress**, **Done**. The default is **Done** only.
+A Condition or End that waits for tickets lets the document go on once every required ticket is in one of the Jira *status categories* ticked here: **To Do**, **In Progress**, **Done**. The default is **Done** only; **Done** always counts and cannot be unticked.
 
 Jira groups every workflow status into one of these three categories, so this works across projects with different workflows. Tick **In Progress** too if, for example, "In review" should already count.
 

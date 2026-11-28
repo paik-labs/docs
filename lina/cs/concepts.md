@@ -40,7 +40,7 @@ Texty akcí mohou obsahovat zástupné značky jako `{page}` nebo `{due}` — vi
 
 Podmínce nebo Konci, které čekají, se říká brána. LINA ji vyhodnocuje *ve chvíli, kdy se někdo nebo něco pokusí pokračovat*: tickety čte z Jiry právě v tu chvíli. Když něco chybí, panel na stránce přesně řekne co: který ticket není hotový, který termín ještě neuplynul.
 
-- Bez volby **Člověk potvrdí (klikne Pokračovat)** se proces posune sám, jakmile všechno platí — když se ticket v Jiře změní, když někdo otevře stránku, nebo při denní kontrole.
+- Bez volby **Člověk potvrdí (klikne Pokračovat)** LINA proces posune, jakmile všechno platí — ve chvíli, kdy se podívá: když jí Jira dá vědět o změně ticketu, nebo když někdo na stránce otevře panel LINA. Denní kontrola se navíc dívá na běhy po termínu a týden na běhy, u kterých LINA zkusila přečíst povinný ticket a nešlo to. Jira dává LINĚ o změnách vědět, jen dokud LINA projekt vidí; zmeškanou změnu LINA zachytí, až někdo otevře panel nebo klikne na **Zkontrolovat znovu**.
 - S ní klikne člověk na **Pokračovat**, jakmile platí všechno ostatní.
 - Lidé uvedení v [nastavení prostoru](space-settings.md) smí s důvodem **Přesto pokračovat**; důvod jde do historie s jejich jménem.
 

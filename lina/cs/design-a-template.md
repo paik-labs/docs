@@ -66,7 +66,7 @@ Vyberte figuru. V části **Pokračuje, když** (u Konce **Končí, když**) za�
 - **Člověk potvrdí (klikne Pokračovat)**
 - **Uplynul termín** — pak nastavte **Odkud se termín vezme**, viz [Termíny a připomínky](due-dates.md).
 
-Platit musí všechno zaškrtnuté. Bez **Člověk potvrdí (klikne Pokračovat)** se proces posune sám, jakmile to platí.
+Platit musí všechno zaškrtnuté. Bez **Člověk potvrdí (klikne Pokračovat)** LINA proces posune, jakmile to platí — když se ticket v Jiře změní, když někdo otevře panel na stránce, nebo po uplynutí termínu při denní kontrole (viz [Brána](concepts.md#brána)).
 
 Konec, kde není nic zaškrtnuté, ukončí proces hned, jak tam dojde. Konec v podprocesu musí na něco čekat — tím říká, kdy je podproces hotový.
 
@@ -78,7 +78,7 @@ Konec, kde není nic zaškrtnuté, ukončí proces hned, jak tam dojde. Konec v 
 
 > V této verzi umí automatické rozcestí větvit jen podle stavu dokumentu. Volbu **Ano / ne** zatím nejde publikovat.
 
-Čáry mohou vést zpět k dřívější figuře, například *Zamítnout* zpět na *Koncept*. Proces tam pak začne nové kolo.
+Čáry mohou vést zpět k dřívější figuře, například *Zamítnout* zpět na *Koncept*. Proces tam pak začne nové kolo. Taková smyčka musí na něco čekat — na člověka (**Člověk potvrdí (klikne Pokračovat)**, ruční rozcestí), na termín nebo na povinný ticket; jinak ji publikace odmítne, protože by proces kroužil sám a opakoval akce svých čar.
 
 ## Akce na čáře
 
@@ -98,7 +98,7 @@ Tickety se zakládají pod **Servisní účet** šablony (viz [Nastavení](#nast
 
 ### Poslat e-mail
 
-Napište **Text** a vyberte lidi v poli **Zmínit**. LINA text zapíše jako komentář na stránku se zmínkou těchto lidí; e-mail pošle Confluence.
+Napište **Text** a vyberte lidi v poli **Zmínit**. LINA text zapíše jako komentář na stránku se zmínkou těchto lidí; e-mail pošle Confluence — podle svých pravidel: kdo stránku nevidí nebo má deaktivovaný účet, nemusí dostat nic. Bez nikoho v poli **Zmínit** je komentář jen poznámkou na stránce a v historii.
 
 ### Nastavit stav
 
@@ -116,7 +116,7 @@ Do polí ticketu a textu e-mailu můžete psát:
 | `{date}` | dnešek |
 | `{process}` | název šablony |
 | `{step}` | kam vede tato čára |
-| `{due}` | termín |
+| `{due}` | termín figury, kam čára vede (prázdné, když ta figura termín nemá) |
 
 ## Podprocesy
 
@@ -127,6 +127,8 @@ Podproces je šablona typu **Podproces** (**Vytvořit** → **Vytvořit podproce
 - Podproces nemůže obsahovat další podproces.
 - Když podproces skončí, může nastavit stav dokumentu (**Když podproces skončí, nastavit stav dokumentu**).
 - Na stránce odznak ukazuje, kde běh uvnitř podprocesu je, například *Jazyková kontrola › Korektura*.
+- Proces jde publikovat, jen když jsou publikované všechny podprocesy, které používá, a proces se svými podprocesy se vejde do limitu velikosti.
+- Podproces nemá vlastní servisní účet: jeho tickety zakládá servisní účet procesu, který ho používá (nebo LINA). Publikace nové verze podprocesu ho znovu zkontroluje pro každý publikovaný proces, který ho používá — pod účtem toho procesu, a u procesu, který startuje sám, i to, že se podproces neptá na termín při spuštění. Problém jmenuje proces, například *Proces „Revize směrnice“: …*.
 
 ## Nastavení
 
@@ -148,7 +150,7 @@ Běhy, které už začaly, si ponechají verzi, se kterou začaly.
 ## Kopírování a mazání
 
 - **Kopírovat** vytvoří nový koncept šablony se stejným nákresem a stavy. Servisní účet se nekopíruje.
-- **Smazat** šablonu odstraní. Běžící procesy doběhnou podle kopie, se kterou začaly. Šablonu podprocesu, kterou používá jiná šablona, smazat nejde.
+- **Smazat** šablonu odstraní. Běžící procesy doběhnou podle kopie, se kterou začaly. Šablonu podprocesu, kterou používá jiná šablona, smazat nejde. Název s *(?)* ve zprávě je šablona, kterou LINA zrovna nepřečetla — pro jistotu se počítá, jako by podproces používala; zkuste to později.
 
 ## Export a import
 
@@ -158,7 +160,7 @@ Soubor poslouží jako záloha šablon, nebo k přenesení stejného procesu na 
 - **Exportovat vše** nad seznamem stáhne všechny šablony daného místa do jednoho souboru: v administraci aplikace globální šablony, v *Nastavení prostoru* → *LINA* šablony toho prostoru. Ukázkové šablony a globální šablony zobrazené v prostoru v souboru nejsou — nejdřív si je zkopírujte.
 - **Importovat…** takový soubor načte a každou šablonu přidá jako nový *koncept*; nic se samo nepublikuje. Šablona, jejíž název je obsazený, dostane na konec „(imported)“. Figury podprocesu ukazují na šablony podprocesů importované s nimi.
 
-Co soubor nese: název, popis, rozsah, kdo smí spustit a ukončit, nákres a stavy. Co nenese: servisní účet, vlastníka, publikované verze a běžící procesy. Projekty v Jiře, lidé a prostory v nákresu zůstanou, jak byly — na jiném siteu je před publikací zkontrolujte; publikace řekne, co chybí. V prostoru je importovaná šablona vždy omezená na ten prostor.
+Co soubor nese: název, popis, rozsah, kdo smí spustit a ukončit, nákres a stavy. Co nenese: servisní účet, vlastníka, publikované verze a běžící procesy. Projekty v Jiře, lidé a prostory v nákresu zůstanou, jak byly — na jiném siteu je před publikací zkontrolujte. Publikace ověří stranu Jiry u akcí s ticketem — projekt, typ úkolu, povinná pole a pole nebo volby, které tento site nemá (panel čáry je označí tlačítkem **Odebrat**) — ale ne lidi a prostory. Pravidlo startu (*Při události stránky*) při importu ztratí prostor a nadřazenou stránku — patří siteu, odkud soubor je; před publikací je vyberte znovu. V prostoru je importovaná šablona vždy omezená na ten prostor.
 
 ## Ukázkové šablony
 

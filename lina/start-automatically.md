@@ -30,6 +30,8 @@ What never starts a process: adding a label later, moving a page, renaming it, o
 
 ## Things to know
 
-- A start rule cannot ask for a due date "when the process is started": nobody is there to enter it. Publishing tells you so; use another way to set the date ([Due dates](due-dates.md)).
+- A start rule cannot ask for a due date "when the process is started": nobody is there to enter it. Publishing tells you so — also when a subprocess of the process asks for one, even if you publish the subprocess later; use another way to set the date ([Due dates](due-dates.md)).
 - A template made in a space can start only on pages of that space.
+- When the rules of several templates fit the same new page, only one process starts: the template whose name comes first alphabetically. Avoid two templates with the same rule (typically a copy of a template).
 - Pages that LINA cannot see (restricted pages) do not start a process — LINA does not even hear about them. See [Permissions](permissions.md#restricted-pages).
+- When Confluence is overloaded at the moment a page is created (for example, a script creates thousands of pages at once), LINA does not start the process on that page and does not try again; start it by hand. The app log names such pages (`rate_limited`).

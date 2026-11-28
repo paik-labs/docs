@@ -19,7 +19,7 @@ The value is in `results[0].value`:
 | `group` | `in_progress`, `valid`, `invalid` or `none` |
 | `process` | template name of the last run on the page |
 | `step` | figure where the run is (in a subprocess: `Subprocess › Figure`); only while it runs |
-| `running` | `true` while the run goes on; `false` when it has ended or the page has none |
+| `running` | `true` while the run goes on; `false` when it has ended; missing when the page has never had a run |
 | `since` | while running: when it got to `step`; after the end: when the run ended (ISO-8601, UTC) |
 | `run` | `running` or `ended` — the same as `running`, as text so it can be searched (`lina_run`) |
 
@@ -28,6 +28,6 @@ The value is in `results[0].value`:
 - Someone who cannot see the page gets 404.
 - A page without the property has no process yet, or its process has not changed since this field was introduced.
 - A copy of a page starts with `{ "group": "none" }`.
-- The value is a copy written after every change of the run. People who may edit the page could technically overwrite it. Use it for reports, not for decisions.
+- The value is a copy written after every change of the run; if Confluence refuses a write, the daily check writes it again (so it may lag by up to a day). People who may edit the page could technically overwrite it. Use it for reports, not for decisions.
 - The key and field names stay as they are; new fields may be added.
 - To find many pages, search first ([Find documents by state](find-documents-by-state.md)), then read the detail here.

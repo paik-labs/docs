@@ -1,12 +1,22 @@
 <img src="../assets/lina.svg" alt="LINA" width="64" height="64">
 
-# LINA — dokumenty, které rozhýbou práci
+# LINA — procesy v Confluence, které předávají práci do Jiry
 
-LINA dá stránce v Confluence proces. Když dokument dojde do určitého bodu, LINA v Jiře založí práci, která z toho plyne, a dokument se neposune dál, dokud ta práce není hotová.
+V LINĚ jednou nakreslíte procesní šablonu — kroky, kdo rozhoduje, které tickety v Jiře cestou vzniknou a na co každý krok čeká — a spustíte ji na libovolné stránce v Confluence.
 
-Typický příklad: nová stránka se směrnicí spustí proces. LINA založí v Jiře ticket ke kontrole pro kontrolora. Stránka čeká u *Kontroly*, dokud ticket není hotový, pak ji člověk schválí nebo vrátí. Schválená směrnice platí rok, potom LINA založí revizní ticket.
+Příklad — specifikace. Schvalovatel v Confluence specifikaci schválí. LINA založí v Jiře implementační ticket s odkazem na stránku. Stránka ukazuje, že na ten ticket čeká. Když ho řešitel uzavře, stránka se posune do *Delivered*, jakmile se to LINA od Jiry dozví.
 
-Proces si nakreslíte sami, jednou, jako šablonu. Každá stránka, na které běží, se řídí nákresem.
+<img src="../assets/handoff-cs.svg" alt="Confluence: Draft, Approve?, Implementation, Delivered. Schválení založí implementační ticket v Jiře; když je hotový, stránka se posune do Delivered." width="760">
+
+| V šabloně nastavíte | Při běhu uvidíte |
+|---|---|
+| *Approve* → založit implementační ticket v projektu Jiry | ticket v Jiře s odkazem zpět na specifikaci |
+| počkat, až bude povinný ticket hotový | na stránce: který ticket drží krok *Implementation* |
+| pak přejít do *Delivered* | řešitel dokončí práci v Jiře; stránka se posune |
+
+[Ukázka se specifikací](examples.md#specification-to-jira-work) · [První běh za deset minut](getting-started.md) · [Navrhnout vlastní šablonu](design-a-template.md)
+
+Šablony umějí i čekat na rozhodnutí člověka, větvit se a čekat na termíny — směrnice třeba rok po schválení dostane revizní ticket. Šablony bez Jiry běží jen v Confluence.
 
 Tohle je česká verze dokumentace. Snímky obrazovky jsou z anglické verze aplikace; LINA mluví jazykem, který má každý uživatel nastavený v profilu Atlassianu.
 

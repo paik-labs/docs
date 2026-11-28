@@ -30,6 +30,8 @@ Co proces nikdy nespustí: pozdější přidání štítku, přesun stránky, p�
 
 ## Dobré vědět
 
-- Pravidlo startu se nemůže ptát na termín „při spuštění procesu“: nikdo tam není, aby ho zadal. Publikace vás upozorní; termín nastavte jinak ([Termíny](due-dates.md)).
+- Pravidlo startu se nemůže ptát na termín „při spuštění procesu“: nikdo tam není, aby ho zadal. Publikace vás upozorní — i když se na něj ptá podproces procesu, a to i při pozdější publikaci podprocesu; termín nastavte jinak ([Termíny](due-dates.md)).
 - Šablona vytvořená v prostoru může startovat jen na stránkách toho prostoru.
+- Když na stejnou novou stránku sedí pravidla několika šablon, spustí se jen jeden proces: šablona, jejíž název je abecedně první. Vyhněte se dvěma šablonám se stejným pravidlem (typicky kopii šablony).
 - Stránky, které LINA nevidí (stránky s omezením), proces nespustí — LINA se o nich ani nedozví. Viz [Oprávnění](permissions.md#stránky-s-omezením).
+- Když je Confluence ve chvíli vzniku stránky přetížená (například skript založí tisíce stránek naráz), LINA na té stránce proces nespustí a znovu to nezkouší; spusťte ho ručně. Log aplikace takové stránky jmenuje (`rate_limited`).

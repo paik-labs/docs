@@ -12,7 +12,7 @@ LINA v Jiře nic nastavovat nepotřebuje. Tickety zakládá z Confluence a čte 
 - Pokud čára vede k figuře s termínem, ticket dostane tento *Due date* ([Termíny](due-dates.md#termín-v-jiře)).
 - Když se proces předčasně ukončí, jeho otevřené tickety dostanou o tom komentář.
 
-*Povinný* ticket drží dokument, dokud není hotový. „Hotový“ je kategorie stavu v Jiře nastavená v [nastavení prostoru](space-settings.md#kdy-je-ticket-hotový) — výchozí *Done*. Ticket zavřete běžným způsobem v Jiře; dokument se pak posune sám.
+*Povinný* ticket drží dokument, dokud není hotový. „Hotový“ je kategorie stavu v Jiře nastavená v [nastavení prostoru](space-settings.md#kdy-je-ticket-hotový) — výchozí *Done*. Ticket zavřete běžným způsobem v Jiře; dokument se posune, jakmile se to LINA dozví — viz [Brána](concepts.md#brána).
 
 ## Panel Source document
 
@@ -24,7 +24,7 @@ Každý ticket založený LINA má v Jiře panel *Source document*. Ukazuje:
 - termín,
 - co ticket pro dokument znamená:
   - *Povinný: dokument nemůže pokračovat, dokud je tento ticket otevřený.*
-  - *Dokument čeká na tento ticket — pokračuje, až budou povinné tickety hotové.*
+  - *Dokument čeká na tento ticket. Až budou povinné tickety hotové, posune se, jakmile Jira dá LINĚ o změně vědět nebo někdo otevře stránku.*
   - *Doprovodný ticket: dokument na něj nečeká.*
 - jestli je proces dokončený, ukončený, nebo už začal další běh.
 

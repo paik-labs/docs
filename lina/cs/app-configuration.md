@@ -10,7 +10,7 @@ Proces zakládá tickety v Jiře pod *servisním účtem*, který určuje jeho �
 - Prázdný seznam: šablony servisní účet nemají a tickety zakládá LINA.
 - Servisní účet šablony smí nastavit jen admini Confluence.
 
-Proč servisní účet: tickety pak mají skutečného zadavatele a o tom, kde smí vznikat, rozhodují oprávnění toho účtu v Jiře. Šablonu, jejíž účet ze seznamu zmizí, nejde publikovat, dokud nezvolí jiný.
+Proč servisní účet: tickety pak mají skutečného zadavatele a o tom, kde smí vznikat, rozhodují oprávnění toho účtu v Jiře. Šablonu, jejíž účet ze seznamu zmizí, nejde publikovat ani spustit — člověkem ani pravidlem startu —, dokud nezvolí jiný. Procesy, které už běží, doběhnou, jak začaly.
 
 ## Šablony v prostorech
 
@@ -19,6 +19,6 @@ Proč servisní účet: tickety pak mají skutečného zadavatele a o tom, kde s
 
 ## Stránky vysypané z koše
 
-Stránka v koši svůj proces ukončí; historie zůstává. Když se stránka z koše vysype, LINA smaže proces i jeho historii po době nastavené v **Proces a jeho historii držet** — od **vůbec — smazat hned** po 12 měsíců (výchozí). LINA to kontroluje jednou týdně.
+Stránka v koši svůj proces ukončí; historie zůstává. Když se stránka z koše vysype, LINA smaže proces i jeho historii po době nastavené v **Proces a jeho historii držet** — od **vůbec — smazat hned** po 12 měsíců (výchozí). LINA to kontroluje jednou týdně a těsně před smazáním se Confluence zeptá ještě jednou — stránka mezitím obnovená si historii nechá. Při **vůbec — smazat hned** může historii přesto ztratit stránka obnovená pod nadřazenou stránku, kterou LINA nevidí, protože ji LINA nerozezná od vysypané.
 
 Klikněte na **Uložit**.

@@ -26,7 +26,7 @@ V části **Dokumenty podle stavu:** vypíšete dokumenty skupiny **Rozpracovan�
 - **Otevřené tickety** — například *1 z 2 otevřeno*, s odkazy a stavem v Jiře; *Všech 2 hotovo*; nebo poznámka, když Jiru nešlo přečíst nebo se ticket nezaložil.
 - **Poslední změna**
 
-Seznam ukazuje 25 řádků; **Načíst další** ukáže další.
+Seznam ukazuje 25 řádků; **Načíst další** ukáže další. S filtrem (například *Uvízlé*) nemusí část mít co ukázat — seznam to pak řekne a nabídne **Načíst další**, místo aby tvrdil, že není nic.
 
 ## Proč dokument čeká
 

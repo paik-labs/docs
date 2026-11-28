@@ -21,8 +21,10 @@ LINA se řídí oprávněními Confluence a Jiry. Nikdy neukáže stránku něko
 ## Tickety a přístup do Jiry
 
 - Tickety se zakládají pod servisním účtem šablony, nebo pod LINA.
-- Při publikaci šablony LINA ověří, že účet, pod kterým se tickety zakládají — i vy jako autor — je smí ve zvoleném projektu zakládat, a jmenovitě vypíše, co chybí.
-- Za běhu chybějící přístup zastaví krok se srozumitelnou zprávou v panelu a v historii, nikdy potichu.
+- Při publikaci šablony — i při změně jejího servisního účtu — LINA ověří, že účet, pod kterým se tickety zakládají — i vy jako autor — je smí ve zvoleném projektu zakládat, a jmenovitě vypíše, co chybí.
+- Za běhu chybějící přístup nikdy není potichu: povinný ticket, který nevznikl, krok podrží; nepovinný se ukáže v panelu a v historii a krok pokračuje.
+- Pravidlo startu se ověří při publikaci: jeho prostor musí být v rozsahu šablony a LINA musí vidět prostor i nadřazenou stránku.
+- Stav ticketů LINA čte pod servisním účtem (nebo pod LINA) — kdo vidí stránku, vidí u každého ticketu klíč a stav, i bez přístupu do toho projektu v Jiře. Text ticketu se ukazuje, jak ho nastavila šablona, nikdy to, co do ticketu později někdo napsal.
 
 ## Stránky s omezením
 

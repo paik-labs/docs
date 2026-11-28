@@ -8,7 +8,7 @@ Osobní prostory nastavení LINA nemají; platí výchozí hodnoty.
 
 ## Kdy je ticket hotový?
 
-Podmínka nebo Konec, které čekají na tickety, pustí dokument dál, jakmile je každý povinný ticket v jedné z *kategorií stavů* Jiry, které tu zaškrtnete: **K udělání**, **Rozpracováno**, **Hotovo**. Výchozí je jen **Hotovo**.
+Podmínka nebo Konec, které čekají na tickety, pustí dokument dál, jakmile je každý povinný ticket v jedné z *kategorií stavů* Jiry, které tu zaškrtnete: **K udělání**, **Rozpracováno**, **Hotovo**. Výchozí je jen **Hotovo**; **Hotovo** se počítá vždy a odškrtnout nejde.
 
 Jira řadí každý stav workflow do jedné z těchto tří kategorií, takže to funguje napříč projekty s různými workflow. Zaškrtněte i **Rozpracováno**, pokud se má například už „In review“ počítat jako hotové.
 

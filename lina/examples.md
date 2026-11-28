@@ -26,7 +26,7 @@ States: *Draft*, *In review*, *Approved*, *Revision due* (valid), *Retired* (not
 
 *Draft* → subprocess *Proofreading* (a required ticket "Proofread …"; over when it is done) → *Approve?*: *Approve* (ends as *Approved*) or *Return* with a comment (back to *Draft*).
 
-While the editor works, the badge shows *LINA · Proofread · Proofreading › Proofread*. When the ticket is done, the procedure moves on by itself.
+While the editor works, the badge shows *LINA · Proofread · Proofreading › Proofread*. When the ticket is done, the procedure moves on — LINA learns of it from Jira (see [The gate](concepts.md#the-gate)).
 
 States: *Draft*, *In proofreading*, *Proofread*, *Approved*.
 

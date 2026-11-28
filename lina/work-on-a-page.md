@@ -33,9 +33,9 @@ When the process is at a Condition or End that waits, the panel shows:
 - every ticket created on the way, with its Jira status and a link; tickets that are not required are marked *(not required)*;
 - how many required tickets are still open, for example *Cannot continue: 1 of 2 required tickets are not done.*;
 - the due date, if it waits for one;
-- *The process moves on by itself as soon as this holds.* — when no click is needed.
+- *LINA checks this when a ticket changes in Jira, when someone opens this panel and, once a due date has passed, in its daily check. Ticket done but still waiting? Click Check again.* — when no click is needed.
 
-The process moves on by itself when a ticket changes in Jira, when someone opens the page, or at the daily check. Click **Check again** to look right now.
+LINA moves the process on when Jira tells it that a ticket changed, or when someone opens this panel. If LINA tried to read a required ticket and could not, its daily check looks again for a week. Jira tells LINA nothing while LINA may not see the project — a ticket closed in that time is picked up when someone opens this panel. Click **Check again** to look right now.
 
 If a ticket cannot be read — *Not found in Jira, or LINA may not see it.* — the document waits. This happens when the ticket was deleted or moved to a project LINA cannot access. See [Troubleshooting](troubleshooting.md).
 
@@ -63,7 +63,31 @@ Sometimes the work cannot be finished — the person responsible left, the ticke
 
 The history records your name and reason. The open tickets stay as they are in Jira.
 
+If you continue anyway at the End of a subprocess, the tickets it was still waiting for do not hold the main process again.
+
+When the space settings allow a *group*, everybody sees **Continue anyway…** — LINA checks the membership only when you click, and says so if you may not.
+
 Below a closed gate, the panel says who may continue anyway in this space, for example *Only space admins can continue before this holds.*
+
+### Remove a ticket from the gate
+
+A required ticket that Jira did not create, that LINA is still creating after a long time, or that Jira no longer finds would keep every later gate of the process closed. The same people see **Remove from the gate…** next to such a ticket:
+
+1. Click **Remove from the gate…**.
+2. Write why the document should stop waiting for it — this is required.
+3. Click **Remove from the gate**.
+
+The document stops waiting for that ticket only; the other tickets still count. If nothing else is missing, the process moves on by itself. The history records your name and reason. A ticket moved to another project is not dead: LINA follows it under its new key.
+
+### Create a ticket again
+
+A required ticket that Jira did not create — or whose creation was interrupted a quarter of an hour ago or more — shows **Create again** to the people who may end the process.
+
+LINA first looks in Jira for a ticket this very action created on this visit of the figure (each ticket LINA creates carries that mark). If Jira did create it and only its answer was lost, LINA attaches that ticket and creates nothing. Only when there is none does it create the ticket once more, as the process's account. The history says which of the two happened, with your name.
+
+- If Jira refused the first attempt (it said why), LINA creates the ticket right away. If Jira did not answer clearly — busy, down, or the creation was interrupted — it may have created the ticket after all: LINA then looks for it only 15 minutes after the attempt, and asks you to try again then.
+- If Jira holds more than one such ticket, LINA cannot tell which one counts: remove the entry from the gate, or continue anyway.
+- Tickets of processes started before this feature carry no such mark: you can only remove them from the gate.
 
 ## End the process early
 

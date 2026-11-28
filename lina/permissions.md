@@ -21,8 +21,10 @@ LINA follows Confluence and Jira permissions. It never shows a page to someone w
 ## Tickets and Jira access
 
 - Tickets are created as the template's service account, or as LINA.
-- When a template is published, LINA checks that the account creating tickets — and you, the author — may create them in the chosen project, and names what is missing.
-- At run time, missing access stops the step with a clear message in the panel and history, never silently.
+- When a template is published — and when its service account is changed — LINA checks that the account creating tickets — and you, the author — may create them in the chosen project, and names what is missing.
+- At run time, missing access is never silent: a required ticket that could not be created holds the step; an optional one is reported in the panel and the history, and the step goes on.
+- A start rule is checked when the template is published: its space must be in the template's scope, and LINA must see the space and the parent page.
+- LINA reads the state of the tickets as the service account (or as LINA) — so anyone who can see the page sees each ticket's key and status, even without access to that Jira project. The ticket's text is shown as the template set it, never what someone later wrote into the ticket.
 
 ## Restricted pages
 

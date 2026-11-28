@@ -40,7 +40,7 @@ Texts of actions can contain placeholders such as `{page}` or `{due}` — see [D
 
 A Condition or End that waits is called a gate. LINA checks it *at the moment someone or something tries to move on*: it reads the tickets from Jira right then. If something is missing, the panel on the page says exactly what: which ticket is not done, which date has not passed.
 
-- Without **A person confirms (clicks Continue)**, the process moves on by itself as soon as everything holds — when a ticket changes in Jira, when someone opens the page, or at the daily check.
+- Without **A person confirms (clicks Continue)**, LINA moves the process on once everything holds — at the moment it looks: when Jira tells it that a ticket changed, or when someone opens the LINA panel on the page. Its daily check also looks at runs whose due date has passed, and for a week at runs where it tried to read a required ticket and could not. Jira tells LINA about a change only while LINA may see the project; a change it missed is picked up when someone opens the panel or clicks **Check again**.
 - With it, a person clicks **Continue** once everything else holds.
 - People named in the [space settings](space-settings.md) may **Continue anyway** with a reason, which goes to the history with their name.
 

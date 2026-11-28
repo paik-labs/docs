@@ -26,7 +26,7 @@ Under **Documents by state:** you can list documents of the group **In progress*
 - **Open tickets** — for example *1 of 2 open*, with links and their Jira status; *All 2 done*; or a note when Jira could not be read or a ticket was not created.
 - **Last change**
 
-The list shows 25 rows; **Load more** shows the next ones.
+The list shows 25 rows; **Load more** shows the next ones. With a filter (for example *Stuck*) a part may have nothing to show — the list then says so and offers **Load more** instead of claiming there is nothing at all.
 
 ## Finding out why a document waits
 

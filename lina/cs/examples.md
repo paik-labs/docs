@@ -26,7 +26,7 @@ Stavy: *Draft*, *In review*, *Approved*, *Revision due* (platné), *Retired* (ne
 
 *Draft* → podproces *Proofreading* (povinný ticket „Proofread …“; skončí, když je hotový) → *Approve?*: *Approve* (končí jako *Approved*), nebo *Return* s komentářem (zpět na *Draft*).
 
-Zatímco korektor pracuje, odznak ukazuje *LINA · Proofread · Proofreading › Proofread*. Když je ticket hotový, postup se posune sám.
+Zatímco korektor pracuje, odznak ukazuje *LINA · Proofread · Proofreading › Proofread*. Když je ticket hotový, postup se posune — LINA se to dozví z Jiry (viz [Brána](concepts.md#brána)).
 
 Stavy: *Draft*, *In proofreading*, *Proofread*, *Approved*.
 

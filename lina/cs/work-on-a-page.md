@@ -33,9 +33,9 @@ Když je proces u Podmínky nebo Konce, které čekají, panel ukazuje:
 - každý ticket založený cestou, s jeho stavem v Jiře a odkazem; tickety, které nejsou povinné, jsou označené *(nepovinný)*;
 - kolik povinných ticketů je ještě otevřených, například *Nejde pokračovat: 1 z 2 povinných ticketů není hotových.*;
 - termín, pokud se na něj čeká;
-- *Proces se posune sám, jakmile tohle platí.* — když není potřeba nic kliknout.
+- *LINA to ověří, když se ticket v Jiře změní, když někdo otevře tento panel, a po uplynutí termínu při denní kontrole. Ticket je hotový, a dokument přesto čeká? Klikněte na Zkontrolovat znovu.* — když není potřeba nic kliknout.
 
-Proces se posune sám, když se ticket v Jiře změní, když někdo otevře stránku, nebo při denní kontrole. Kliknutím na **Zkontrolovat znovu** se podíváte hned.
+LINA proces posune, když jí Jira dá vědět o změně ticketu, nebo když někdo otevře tento panel. Když LINA zkusila přečíst povinný ticket a nešlo to, denní kontrola se týden dívá znovu. Dokud LINA projekt nevidí, Jira jí nedá vědět nic — ticket zavřený v té době LINA zachytí, až někdo otevře tento panel. Kliknutím na **Zkontrolovat znovu** se podíváte hned.
 
 Pokud ticket nejde přečíst — *V Jiře nenalezen, nebo ho LINA nesmí vidět.* — dokument čeká. Stává se to, když byl ticket smazán nebo přesunut do projektu, kam LINA nemá přístup. Viz [Řešení potíží](troubleshooting.md).
 
@@ -63,7 +63,31 @@ Někdy práci nejde dokončit — odpovědný člověk odešel, ticket už není
 
 Historie zaznamená vaše jméno a důvod. Otevřené tickety v Jiře zůstanou, jak jsou.
 
+Když přesto pokračujete na Konci podprocesu, tickety, na které ještě čekal, už hlavní proces znovu nedrží.
+
+Když nastavení prostoru povoluje *skupinu*, vidí **Přesto pokračovat…** každý — členství LINA ověří až po kliknutí a řekne, pokud nesmíte.
+
 Pod zavřenou bránou panel řekne, kdo smí v tomto prostoru přesto pokračovat, například *Dřív, než tohle platí, smí pokračovat jen admini prostoru.*
+
+### Vyřazení ticketu z brány
+
+Povinný ticket, který Jira nezaložila, který LINA i po dlouhé době pořád zakládá, nebo který Jira už nenajde, by držel zavřené všechny další brány procesu. Stejní lidé u takového ticketu vidí **Vyřadit z brány…**:
+
+1. Klikněte na **Vyřadit z brány…**.
+2. Napište, proč má dokument na ticket přestat čekat — je to povinné.
+3. Klikněte na **Vyřadit z brány**.
+
+Dokument přestane čekat jen na tento ticket; ostatní tickety se počítají dál. Když už nic jiného nechybí, proces se posune sám. Historie zaznamená vaše jméno a důvod. Ticket přesunutý do jiného projektu mrtvý není: LINA ho najde pod novým klíčem.
+
+### Opětovné založení ticketu
+
+U povinného ticketu, který Jira nezaložila — nebo jehož zakládání se přerušilo před čtvrthodinou a víc — vidí lidé, kteří smějí proces ukončit, tlačítko **Založit znovu**.
+
+LINA se nejdřív podívá do Jiry, jestli tam není ticket, který založila právě tato akce při této návštěvě figury (každý ticket od LINY takovou značku nese). Pokud ho Jira založila a ztratila se jen její odpověď, LINA ten ticket připojí a nic nezakládá. Teprve když žádný není, založí ticket ještě jednou, pod účtem procesu. Historie řekne, co z toho se stalo, i s vaším jménem.
+
+- Pokud Jira první pokus odmítla (a řekla proč), LINA ticket založí hned. Pokud Jira jasně neodpověděla — byla přetížená, nedostupná, nebo se zakládání přerušilo — možná ticket přece jen založila: LINA ho pak hledá až 15 minut po pokusu a požádá vás, ať to zkusíte potom.
+- Má-li Jira takových ticketů víc, LINA nepozná, který se počítá: vyřaďte záznam z brány, nebo přesto pokračujte.
+- Tickety procesů spuštěných před touto funkcí značku nemají: ty jde jen vyřadit z brány.
 
 ## Předčasné ukončení procesu
 

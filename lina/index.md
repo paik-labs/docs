@@ -1,12 +1,22 @@
 <img src="assets/lina.svg" alt="LINA" width="64" height="64">
 
-# LINA — documents that set work in motion
+# LINA — Confluence processes that hand work to Jira
 
-LINA gives a Confluence page a process. When the document reaches a certain point, LINA creates the work that follows from it in Jira, and the document does not move on until that work is done.
+In LINA you draw a process template once — the steps, who decides, which Jira tickets are created on the way, and what each step waits for — and run it on any Confluence page.
 
-A typical example: a new policy page starts a process. LINA creates a review ticket in Jira for the reviewer. The page waits at *Review* until the ticket is done, then a person approves or returns it. The approved policy is valid for a year, then LINA creates a revision ticket.
+An example — a specification. A reviewer approves the specification in Confluence. LINA creates the implementation ticket in Jira, linked to the page. The page shows that it waits for that ticket. When the implementer closes it, the page moves on to *Delivered* as soon as LINA learns of it from Jira.
 
-You draw the process yourself, once, as a template. Every page that runs it follows the drawing.
+<img src="assets/handoff.svg" alt="Confluence: Draft, Approve?, Implementation, Delivered. Approving creates the implementation ticket in Jira; when it is done, the page moves on to Delivered." width="760">
+
+| In the template you set | When it runs you see |
+|---|---|
+| *Approve* → create an implementation ticket in a Jira project | the ticket in Jira, with a link back to the specification |
+| wait until the required ticket is done | on the page: which ticket holds the step *Implementation* |
+| then move to *Delivered* | the implementer finishes in Jira; the page moves on |
+
+[See the specification example](examples.md#specification-to-jira-work) · [Try a first run in ten minutes](getting-started.md) · [Draw your own template](design-a-template.md)
+
+Templates can also wait for a person's decision, branch, and wait for due dates — a policy, for example, gets a revision ticket a year after approval. Templates without Jira run in Confluence alone.
 
 ## Find what you need
 

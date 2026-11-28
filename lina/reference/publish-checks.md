@@ -9,6 +9,9 @@ The messages say what to fix. For the figures and fields they mention, see [Desi
 ## Start and the start rule
 
 - "‹name›" asks for its due date at start, but the process starts automatically on a page event — nobody is there to enter it. Choose another way.
+- The start rule runs in space ‹space›, but the template is offered only in other spaces — add ‹space› to the scope.
+- LINA cannot see space ‹space› — it would never notice new pages there. Check the space permissions for the app.
+- LINA cannot see the parent page of the start rule (restricted, deleted or in the trash) — it would never start a process under it.
 - The subprocess "‹name›" asks for a due date when the process is started, but this process starts automatically on a page event — nobody is there to enter it.
 - Start runs on a page event: choose the event and the space.
 - Start runs on a page event: choose the space.
@@ -22,6 +25,8 @@ The messages say what to fix. For the figures and fields they mention, see [Desi
 
 ## Figures
 
+- A subprocess cannot start by itself on a page event — only a process can.
+- The subprocess "‹name›" has no published version — publish it first.
 - A figure has no name (‹figure type›).
 - The subprocess "‹name›" has no template chosen.
 - The condition "‹name›" waits for nothing; tick what it waits for.
@@ -40,6 +45,19 @@ The messages say what to fix. For the figures and fields they mention, see [Desi
 
 - The e-mail action "‹name›" has no text.
 - The ticket action "‹name›" is missing: ‹fields›.
+- Jira asks to slow down while checking project ‹project›; publish again in a minute.
+- Jira could not be reached to check project ‹project›; publish again.
+- You cannot create issues in project ‹project›, so this process may not create them for you there.
+- The service account cannot create issues in project ‹project›.
+- The app cannot create issues in project ‹project›.
+- Issue type "‹type›" is not available in project ‹project› for the service account.
+- Issue type "‹type›" is not available in project ‹project› for the app.
+- Ticket "‹ticket›" in ‹project›: the mandatory field "‹field›" is empty.
+- Ticket "‹ticket›" in ‹project›: the mandatory field "‹field›" has a type LINA cannot fill yet.
+- Ticket "‹ticket›" in ‹project›: the field "‹field›" is not on the create screen of ‹type› — remove it from the line action.
+- Ticket "‹ticket›" in ‹project›: it takes the due date of the figure its line leads to, but Due date is not on the create screen of ‹type›. Add Due date to that screen in Jira, or untick copying the due date in the line action.
+- Ticket "‹ticket›" in ‹project›: the field "‹field›" has a value Jira does not offer here — pick it again.
+- LINA itself cannot see project ‹project›, so it could not tell when the tickets are done. Give the app access to the project.
 
 ## Due dates and reminders
 
@@ -66,6 +84,10 @@ The messages say what to fix. For the figures and fields they mention, see [Desi
 
 ## Service account and deleting
 
+- ‹where›: too long or too large — at most ‹max›.
+- ‹where›: this value is not valid.
+- Process "‹process›": ‹text›
+- The process and its subprocesses take ‹size› KiB together; the maximum is ‹max› KiB. Make one of them smaller.
 - The service account of this template is not on the list of allowed service accounts (app Configuration). Choose another one, or ask a Confluence admin to add it.
 - Used as a subprocess by "‹name›".
 
