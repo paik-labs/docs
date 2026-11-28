@@ -10,18 +10,6 @@ layout: default
   {%- assign navigation_label = 'Dokumentace LINA' -%}
 {%- endif %}
 <link rel="stylesheet" href="{{ '/assets/lina-navigation.css' | relative_url }}">
-{%- assign english_url = page.url | replace_first: '/lina/cs/', '/lina/' | replace: '/index.html', '/' -%}
-{%- assign czech_url = english_url | replace_first: '/lina/', '/lina/cs/' -%}
-<header class="lina-doc-header" lang="{{ language }}">
-  <a class="lina-doc-brand" href="{{ '/' | relative_url }}">
-    <img src="{{ '/assets/paiklabs.svg' | relative_url }}" width="36" height="36" alt="">
-    <span>PAIK Labs</span>
-  </a>
-  <nav class="lina-doc-languages" aria-label="{% if language == 'cs' %}Jazyk dokumentace{% else %}Documentation language{% endif %}">
-    <a href="{{ czech_url | relative_url }}" hreflang="cs" lang="cs"{% if language == 'cs' %} aria-current="page"{% endif %}>Česky</a>
-    <a href="{{ english_url | relative_url }}" hreflang="en" lang="en"{% if language == 'en' %} aria-current="page"{% endif %}>English</a>
-  </nav>
-</header>
 <div class="lina-doc-layout" lang="{{ language }}">
   <aside class="lina-doc-sidebar">
     {% include lina-navigation.html language=language root=docs_root label=navigation_label %}

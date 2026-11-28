@@ -1,43 +1,36 @@
-/* Use the documentation header in place of Primer's site title. */
-.markdown-body:has(> .lina-doc-header) > h1:first-child { display: none; }
+/* Primer and the documentation's inline styles can otherwise override the brand link color. */
+.markdown-body:has(> .lina-doc-layout) a { color: #805000 !important; }
 
-.lina-doc-header, .lina-doc-layout {
-  --paik-amber-ink: #805000;
-  --paik-amber-light: #fff1d2;
-  --paik-accent: #f6a609;
-}
-
-.lina-doc-header {
+.lina-site-heading {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: .65rem 1rem;
+  gap: .5rem .8rem;
   margin-bottom: 1.5rem;
-  padding-bottom: .85rem;
-  border-bottom: 2px solid var(--paik-accent);
+  padding-bottom: .3rem;
+  border-bottom: 1px solid #d0d7de;
 }
 
-.markdown-body .lina-doc-header a,
-.markdown-body .lina-doc-layout a { color: var(--paik-amber-ink); }
-.lina-doc-header a:focus-visible,
-.lina-doc-layout a:focus-visible { outline: 2px solid var(--paik-amber-ink); outline-offset: 2px; }
-
-.lina-doc-brand {
+.markdown-body .lina-site-heading > h1 { margin: 0; padding: 0; border: 0; }
+.lina-site-heading > h1 > a {
   display: inline-flex;
   align-items: center;
-  gap: .6rem;
-  font-size: clamp(1.25rem, 3vw, 1.55rem);
-  font-weight: 750;
+  gap: .5rem;
   white-space: nowrap;
 }
-
-.lina-doc-brand img { flex: none; vertical-align: middle; }
-.lina-doc-languages { display: flex; gap: .75rem; margin-inline-start: auto; font-size: .9rem; }
-.lina-doc-languages a[aria-current="page"] {
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: .25em;
+.lina-site-heading img {
+  flex: none;
+  width: clamp(2.25rem, 5vw, 3rem);
+  height: auto;
+  border-radius: .5rem;
+  background: #fff1d2;
+}
+.lina-site-heading .lina-lang {
+  display: flex;
+  gap: .75rem;
+  margin-inline-start: auto;
+  font-size: .875rem;
 }
 
 .lina-doc-layout {
@@ -61,7 +54,7 @@
 .lina-doc-nav ul { padding: 0; margin: 0; list-style: none; }
 .lina-doc-nav li + li { margin-top: .1rem; }
 .lina-doc-nav a { display: block; padding: .25rem .55rem; border-radius: .3rem; font-size: .9rem; }
-.lina-doc-nav a[aria-current="page"] { background: var(--paik-amber-light); font-weight: 700; }
+.lina-doc-nav a[aria-current="page"] { background: #fff1d2; font-weight: 700; }
 .lina-doc-content { min-width: 0; }
 
 @media (max-width: 48rem) {
@@ -76,4 +69,9 @@
   }
   .lina-doc-menu summary { cursor: pointer; font-weight: 700; }
   .lina-doc-menu[open] .lina-doc-nav { margin-top: .6rem; }
+}
+
+@media (max-width: 24rem) {
+  .markdown-body .lina-site-heading > h1 { font-size: 1.4rem; }
+  .lina-site-heading .lina-lang { gap: .4rem; font-size: .8rem; }
 }
