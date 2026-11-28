@@ -6,7 +6,7 @@ V LINĚ jednou nakreslíte procesní šablonu — kroky, kdo rozhoduje, které t
 
 Příklad — specifikace. Schvalovatel v Confluence specifikaci schválí. LINA založí v Jiře implementační ticket s odkazem na stránku. Stránka ukazuje, že na ten ticket čeká. Když ho řešitel uzavře, stránka se posune do *Delivered*, jakmile se to LINA od Jiry dozví.
 
-<img src="../assets/handoff-cs.svg" alt="Confluence: Draft, Approve?, Implementation, Delivered. Schválení založí implementační ticket v Jiře; když je hotový, stránka se posune do Delivered." width="760">
+<picture><source media="(max-width: 600px)" srcset="../assets/handoff-narrow-cs.svg"><img src="../assets/handoff-cs.svg" alt="Confluence: Draft, Approve?, Implementation, Delivered. Schválení založí implementační ticket v Jiře; když je hotový, stránka se posune do Delivered." width="760"></picture>
 
 | V šabloně nastavíte | Při běhu uvidíte |
 |---|---|
