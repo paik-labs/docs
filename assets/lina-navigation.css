@@ -42,6 +42,18 @@
   clip-path: inset(0 -100vmax);
 }
 
+
+.lina-site-heading::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: #536174;
+  box-shadow: 0 0 0 100vmax #536174;
+  clip-path: inset(0 -100vmax);
+  pointer-events: none;
+}
+
 .markdown-body .lina-site-heading > h1 {
   margin: 0;
   padding: 0;
