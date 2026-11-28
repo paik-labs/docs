@@ -1,0 +1,24 @@
+---
+layout: default
+---
+{%- assign language = 'en' -%}
+{%- assign docs_root = '/lina/' -%}
+{%- assign navigation_label = 'LINA documentation' -%}
+{%- if page.url contains '/lina/cs/' -%}
+  {%- assign language = 'cs' -%}
+  {%- assign docs_root = '/lina/cs/' -%}
+  {%- assign navigation_label = 'Dokumentace LINA' -%}
+{%- endif %}
+<link rel="stylesheet" href="{{ '/assets/lina-navigation.css' | relative_url }}">
+<div class="lina-doc-layout" lang="{{ language }}">
+  <aside class="lina-doc-sidebar">
+    {% include lina-navigation.html language=language root=docs_root label=navigation_label %}
+  </aside>
+  <details class="lina-doc-menu">
+    <summary>{{ navigation_label }}</summary>
+    {% include lina-navigation.html language=language root=docs_root label=navigation_label %}
+  </details>
+  <div class="lina-doc-content">
+    {{ content }}
+  </div>
+</div>

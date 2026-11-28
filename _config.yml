@@ -1,2 +1,8 @@
 title: Paik Labs
 description: Apps for Atlassian Cloud
+defaults:
+  - scope:
+      path: lina
+      type: pages
+    values:
+      layout: lina-docs

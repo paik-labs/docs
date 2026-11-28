@@ -70,7 +70,7 @@
   }
   function init() {
     landOnHash();
-    var body = document.querySelector('.markdown-body');
+    var body = document.querySelector('.lina-doc-content') || document.querySelector('.markdown-body');
     if (!body) return;
     var style = document.createElement('style');
     style.textContent = '.lina-search{position:relative;margin:0 0 24px}.lina-search input{width:100%;padding:8px 12px;font-size:16px;border:1px solid #d0d7de;border-radius:6px}' +

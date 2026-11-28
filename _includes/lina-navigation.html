@@ -1,0 +1,13 @@
+{%- assign current_url = page.url | replace: '/index.html', '/' -%}
+<nav class="lina-doc-nav" aria-label="{{ include.label }}">
+  {% for group in site.data.lina-navigation %}
+    {% assign group_title = group[include.language] %}
+    {% if group_title %}<p>{{ group_title }}</p>{% endif %}
+    <ul>
+      {% for entry in group.pages %}
+        {% assign href = include.root | append: entry.path %}
+        <li><a href="{{ href | relative_url }}"{% if href == current_url %} aria-current="page"{% endif %}>{{ entry[include.language] }}</a></li>
+      {% endfor %}
+    </ul>
+  {% endfor %}
+</nav>

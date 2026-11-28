@@ -1,0 +1,36 @@
+- pages:
+    - { path: "", cs: Přehled LINY, en: LINA overview }
+- cs: Začínáme
+  en: Getting started
+  pages:
+    - { path: getting-started.html, cs: První spuštění, en: First run }
+    - { path: concepts.html, cs: Jak LINA funguje, en: How LINA works }
+- cs: Tvorba procesů
+  en: Building processes
+  pages:
+    - { path: design-a-template.html, cs: Návrh šablony, en: Design a template }
+    - { path: start-automatically.html, cs: Automatické spuštění, en: Start automatically }
+    - { path: examples.html, cs: Příklady, en: Examples }
+- cs: Práce s dokumenty
+  en: Working with documents
+  pages:
+    - { path: work-on-a-page.html, cs: Práce s procesem na stránce, en: Work with a process on a page }
+    - { path: document-states.html, cs: Stavy dokumentu, en: Document states }
+    - { path: due-dates.html, cs: Termíny a připomínky, en: Due dates and reminders }
+    - { path: space-overview.html, cs: Přehled prostoru, en: Space overview }
+    - { path: find-documents-by-state.html, cs: Hledání dokumentů podle stavu, en: Find documents by state }
+    - { path: pages-copy-move-delete.html, cs: Kopírování a přesun stránek, en: Copy and move pages }
+    - { path: macros.html, cs: Makra, en: Macros }
+- cs: Jira
+  en: Jira
+  pages:
+    - { path: jira.html, cs: LINA v Jiře, en: LINA in Jira }
+- cs: Správa a řešení potíží
+  en: Administration and troubleshooting
+  pages:
+    - { path: space-settings.html, cs: Nastavení prostoru, en: Space settings }
+    - { path: permissions.html, cs: Oprávnění, en: Permissions }
+    - { path: reference/publish-checks.html, cs: Kontroly při publikaci, en: Publish checks }
+    - { path: app-configuration.html, cs: Nastavení aplikace, en: App configuration }
+    - { path: troubleshooting.html, cs: Řešení potíží, en: Troubleshooting }
+    - { path: read-api.html, cs: Čtecí API, en: Read API }
