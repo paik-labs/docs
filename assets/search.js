@@ -105,7 +105,12 @@
       logo.alt = '';
       logo.width = 48;
       logo.height = 48;
-      siteLink.prepend(logo);
+      var labs = document.createElement('span');
+      labs.className = 'lina-site-accent';
+      labs.textContent = 'Labs';
+      var wordmark = document.createElement('span');
+      wordmark.append('PAIK ', labs);
+      siteLink.replaceChildren(logo, wordmark);
     } else {
       body.insertBefore(lang, box);
     }
