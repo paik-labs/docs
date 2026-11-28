@@ -9,7 +9,7 @@ layout: default
   {%- assign docs_root = '/lina/cs/' -%}
   {%- assign navigation_label = 'Dokumentace LINA' -%}
 {%- endif %}
-<link rel="stylesheet" href="{{ '/assets/lina-navigation.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/lina-navigation.css' | relative_url }}?v={{ site.github.build_revision | default: site.time | uri_escape }}">
 <div class="lina-doc-layout" lang="{{ language }}">
   <aside class="lina-doc-sidebar">
     {% include lina-navigation.html language=language root=docs_root label=navigation_label %}
