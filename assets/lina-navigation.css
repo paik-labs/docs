@@ -1,6 +1,13 @@
+@media (min-width: 48.001rem) {
+  body:has(.lina-doc-layout) {
+    background: #16202e;
+  }
+}
+
 /* Match the homepage's container width and gutters over Primer's defaults. */
 .markdown-body:has(> .lina-doc-layout) {
   width: min(72rem, calc(100% - 3rem));
+  min-height: 100vh;
   max-width: none;
   margin-inline: auto;
   margin-block-start: 0 !important;
@@ -20,7 +27,7 @@
   justify-content: space-between;
   gap: .5rem .8rem;
   min-height: 5rem;
-  margin-bottom: 1.5rem;
+  margin-bottom: 0;
   color: #f4f7fb;
 }
 
@@ -66,7 +73,8 @@
   display: grid;
   grid-template-columns: minmax(12rem, 15rem) minmax(0, 1fr);
   align-items: start;
-  gap: clamp(1.25rem, 3vw, 2.5rem);
+  column-gap: clamp(1.25rem, 3vw, 2.5rem);
+  padding: 1.5rem 1rem 2rem;
 }
 
 .lina-doc-sidebar {
@@ -85,9 +93,10 @@
 .lina-doc-nav a { display: block; padding: .25rem .55rem; border-radius: .3rem; font-size: .9rem; }
 .lina-doc-nav a[aria-current="page"] { background: #fff1d2; font-weight: 700; }
 .lina-doc-content { min-width: 0; }
+.markdown-body .lina-doc-content > .lina-search + h1 { margin-top: 0; }
 
 @media (max-width: 48rem) {
-  .lina-doc-layout { display: block; }
+  .lina-doc-layout { display: block; padding-inline: 0; }
   .lina-doc-sidebar { display: none; }
   .lina-doc-menu {
     display: block;

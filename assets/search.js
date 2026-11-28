@@ -83,8 +83,7 @@
     box.className = 'lina-search';
     box.setAttribute('role', 'search');
     box.innerHTML = '<input type="search" placeholder="' + T.placeholder + '" aria-label="' + T.label + '" autocomplete="off"><ol hidden></ol>';
-    var header = body.querySelector('h1');
-    body.insertBefore(box, header && header.parentNode === body ? header.nextSibling : body.firstChild);
+    body.prepend(box);
     var lang = document.createElement('nav');
     lang.className = 'lina-lang';
     lang.setAttribute('aria-label', CS ? 'Jazyk' : 'Language');
