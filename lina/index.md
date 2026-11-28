@@ -6,7 +6,7 @@ In LINA you draw a process template once — the steps, who decides, which Jira 
 
 An example — a specification. A reviewer approves the specification in Confluence. LINA creates the implementation ticket in Jira, linked to the page. The page shows that it waits for that ticket. When the implementer closes it, the page moves on to *Delivered* as soon as LINA learns of it from Jira.
 
-<picture><source media="(max-width: 600px)" srcset="assets/handoff-narrow.svg"><img src="assets/handoff.svg" alt="Confluence: Draft, Approve?, Implementation, Delivered. Approving creates the implementation ticket in Jira; when it is done, the page moves on to Delivered." width="760"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/handoff-narrow.svg"><img src="assets/handoff.svg" alt="Confluence: Draft, Approve?, Implementation, Delivered. Approving creates the implementation ticket in Jira; when it is done, the page moves on to Delivered." width="100%" style="width:100%;height:auto"></picture>
 
 | In the template you set | When it runs you see |
 |---|---|
