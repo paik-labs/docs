@@ -84,6 +84,27 @@
     box.setAttribute('role', 'search');
     box.innerHTML = '<input type="search" placeholder="' + T.placeholder + '" aria-label="' + T.label + '" autocomplete="off"><ol hidden></ol>';
     body.prepend(box);
+    var layout = body.closest('.lina-doc-layout');
+    var sections = body.querySelectorAll('h2[id]');
+    if (layout && sections.length) {
+      var outline = document.createElement('nav');
+      var label = document.createElement('p');
+      var items = document.createElement('ul');
+      outline.className = 'lina-doc-outline';
+      label.textContent = CS ? 'Na této stránce' : 'On this page';
+      label.id = 'lina-doc-outline-label';
+      outline.setAttribute('aria-labelledby', label.id);
+      sections.forEach(function (section) {
+        var item = document.createElement('li');
+        var link = document.createElement('a');
+        link.href = '#' + encodeURIComponent(section.id);
+        link.textContent = section.textContent;
+        item.appendChild(link);
+        items.appendChild(item);
+      });
+      outline.append(label, items);
+      layout.appendChild(outline);
+    }
     var lang = document.createElement('nav');
     lang.className = 'lina-lang';
     lang.setAttribute('aria-label', CS ? 'Jazyk' : 'Language');
