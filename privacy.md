@@ -23,7 +23,7 @@ The App does not read or store page content beyond the title, parent, author and
 
 ## 3. What we can see
 
-We do not have access to your Confluence or Jira content or to the data in Forge Storage. Atlassian provides us with technical logs of the App (for example error messages and identifiers of pages, spaces and processes) so that we can fix problems, and with licensing and usage information through the Atlassian Marketplace.
+We do not have access to your Confluence or Jira content or to the data in Forge Storage. Atlassian provides us with technical logs of the App (for example error messages and identifiers of pages, spaces and processes) so that we can fix problems, and with licensing and usage information through the Atlassian Marketplace. The App also writes a few anonymous milestones into these logs (for example that the sample document was tried or that the first own process finished, and how many minutes after installation) so that we can see whether new installations reach a result; they contain no names, account identifiers or content.
 
 ## 4. Retention and deletion
 
