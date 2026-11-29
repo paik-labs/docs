@@ -26,7 +26,7 @@ States: *Draft*, *In review*, *Approved*, *Revision due* (valid), *Retired* (not
 
 *Draft* → subprocess *Proofreading* (a required ticket "Proofread …"; over when it is done) → *Approve?*: *Approve* (ends as *Approved*) or *Return* with a comment (back to *Draft*).
 
-While the editor works, the badge shows *LINA · Proofread · Proofreading › Proofread*. When the ticket is done, the procedure moves on — LINA learns of it from Jira (see [The gate](concepts.md#the-gate)).
+While the editor works, the badge shows *LINA · In proofreading · Proofreading › Proofread*; when the subprocess ends, the state becomes *Proofread*. When the ticket is done, the procedure moves on — LINA learns of it from Jira (see [The gate](concepts.md#the-gate)).
 
 States: *Draft*, *In proofreading*, *Proofread*, *Approved*.
 
@@ -78,7 +78,7 @@ The *Document lifecycle* sample, step by step:
    - *Approve?* → *Draft*, label *Reject*, **Choosing this branch needs a comment**: **Set state** *Draft*.
    - *Approved* → *Expired*: **Create ticket** "Revise {page}", required; **Set state** *Revision due*.
    - *Expired* → *Keep the document?*
-   - *Keep the document?* → *Draft*, label *Revise*.
+   - *Keep the document?* → *Draft*, label *Revise*: **Set state** *Draft*.
    - *Keep the document?* → *Retired*, label *Retire*, comment required.
 4. **Save**, **Publish**.
 

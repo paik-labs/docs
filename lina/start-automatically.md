@@ -17,7 +17,7 @@ What never starts a process: adding a label later, moving a page, renaming it, o
    - **Title contains** one of the words,
    - **Author** is one of the people.
 6. Optional:
-   - **Also start on copies of a page** — a copy of a page counts as a new page.
+   - **Also start on copies of a page** — a copy of a page counts as a new page. Copying a page tree copies every page in it: each copy that matches starts its own process.
    - **Also allow a manual start** — the template is also offered on other pages to start by hand. Without it, it starts only by the rule.
 7. **Save** and **Publish**. The rule works from publishing on.
 
@@ -35,3 +35,7 @@ What never starts a process: adding a label later, moving a page, renaming it, o
 - When the rules of several templates fit the same new page, only one process starts: the template whose name comes first alphabetically. Avoid two templates with the same rule (typically a copy of a template).
 - Pages that LINA cannot see (restricted pages) do not start a process — LINA does not even hear about them. See [Permissions](permissions.md#restricted-pages).
 - When Confluence is overloaded at the moment a page is created (for example, a script creates thousands of pages at once), LINA does not start the process on that page and does not try again; start it by hand. The app log names such pages (`rate_limited`).
+
+## Limit
+
+One template starts at most 50 processes automatically in an hour — a copied page tree, a script or an import cannot flood Jira with tickets. Pages over the limit get no process (start it by hand, if the template allows it), and the designer tells the template's owner: *The start rule hit its limit of 50 automatic starts in an hour*.

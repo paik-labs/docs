@@ -12,6 +12,8 @@ Podmínka nebo Konec, které čekají na tickety, pustí dokument dál, jakmile 
 
 Jira řadí každý stav workflow do jedné z těchto tří kategorií, takže to funguje napříč projekty s různými workflow. Zaškrtněte i **Rozpracováno**, pokud se má například už „In review“ počítat jako hotové.
 
+Kategorie říká, že práce skončila, ne jak. Ticket uzavřený jako *Declined*, *Canceled* nebo *Won't do* je také v kategorii *Hotovo* (například v Jira Service Management), takže pustí dokument dál stejně jako dokončený. Má-li zamítnutí dokument zastavit, nenechávejte rozhodnutí na ticketu: za Podmínku dejte [ruční rozcestí](design-a-template.md#rozcestí), kde člověk zvolí schválení, nebo vrácení dokumentu.
+
 ## Kdo smí přesto pokračovat
 
 Tito lidé smí pustit dokument dál dřív, než jsou jeho tickety hotové nebo než uplyne termín, s povinným důvodem ([Přesto pokračovat](work-on-a-page.md#přesto-pokračovat)):

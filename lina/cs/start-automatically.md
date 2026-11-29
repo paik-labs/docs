@@ -17,7 +17,7 @@ Co proces nikdy nespustí: pozdější přidání štítku, přesun stránky, p�
    - **Název obsahuje** jedno ze slov,
    - **Autor** je jeden z lidí.
 6. Volitelně:
-   - **Spustit i na kopiích stránky** — kopie stránky se počítá jako nová stránka.
+   - **Spustit i na kopiích stránky** — kopie stránky se počítá jako nová stránka. Kopie stromu stránek kopíruje každou stránku v něm: každá kopie, která podmínkám vyhoví, spustí vlastní proces.
    - **Dovolit i ruční spuštění** — šablona se nabízí i na ostatních stránkách ke spuštění ručně. Bez toho startuje jen pravidlem.
 7. **Uložit** a **Publikovat**. Pravidlo platí od publikace.
 
@@ -35,3 +35,7 @@ Co proces nikdy nespustí: pozdější přidání štítku, přesun stránky, p�
 - Když na stejnou novou stránku sedí pravidla několika šablon, spustí se jen jeden proces: šablona, jejíž název je abecedně první. Vyhněte se dvěma šablonám se stejným pravidlem (typicky kopii šablony).
 - Stránky, které LINA nevidí (stránky s omezením), proces nespustí — LINA se o nich ani nedozví. Viz [Oprávnění](permissions.md#stránky-s-omezením).
 - Když je Confluence ve chvíli vzniku stránky přetížená (například skript založí tisíce stránek naráz), LINA na té stránce proces nespustí a znovu to nezkouší; spusťte ho ručně. Log aplikace takové stránky jmenuje (`rate_limited`).
+
+## Strop
+
+Jedna šablona spustí automaticky nejvýš 50 procesů za hodinu — kopie stromu stránek, skript ani import tak nezaplaví Jiru tickety. Stránky nad strop proces nedostanou (spusťte ho ručně, pokud to šablona dovolí) a návrhář to vlastníkovi šablony řekne: *Pravidlo startu narazilo na strop 50 automatických startů za hodinu*.

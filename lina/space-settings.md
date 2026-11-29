@@ -12,6 +12,8 @@ A Condition or End that waits for tickets lets the document go on once every req
 
 Jira groups every workflow status into one of these three categories, so this works across projects with different workflows. Tick **In Progress** too if, for example, "In review" should already count.
 
+The category says the work is over, not how it ended. A ticket closed as *Declined*, *Canceled* or *Won't do* is in the category *Done* too (in Jira Service Management, for example), so it lets the document go on like a finished one. If a rejection must stop the document, do not leave the decision to the ticket: put a [manual fork](design-a-template.md#forks) after the Condition, where a person chooses to approve or to send the document back.
+
 ## Who may continue anyway
 
 These people may let a document go on before its tickets are done or its due date has passed, with a required reason ([Continue anyway](work-on-a-page.md#continue-anyway)):

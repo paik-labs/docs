@@ -11,7 +11,7 @@ LINA dělá [stav dokumentu](document-states.md) vyhledatelným v Confluence. K 
 
 ## Kde hledat
 
-1. *Rozšířené hledání v Confluence* — filtry *LINA document state* a *LINA state group*.
+1. *Rozšířené hledání v Confluence* — filtry *LINA document state*, *LINA state group*, *LINA process running* a *LINA process*.
 2. *CQL v adrese hledání:* `/wiki/search?cql=lina_state%20%3D%20%22Approved%22`
 3. Makro [LINA documents](macros.md#lina-documents) — seznam na stránce bez psaní CQL. Fungují i jiná makra, která berou CQL.
 4. *REST API* `GET /wiki/rest/api/search?cql=…` — pro skripty a Automation.

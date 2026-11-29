@@ -58,6 +58,9 @@ Hlášky říkají, co opravit. Figury a pole, o kterých mluví, popisuje [Náv
 - Ticket „‹ticket›“ v ‹project›: přebírá termín figury, kam čára vede, ale pole Due date na formuláři pro vytvoření ‹type› není. Přidejte Due date na ten formulář v Jiře, nebo v akci na čáře zrušte kopírování termínu.
 - Ticket „‹ticket›“ v ‹project›: pole „‹field›“ má hodnotu, kterou tu Jira nenabízí — vyberte ji znovu.
 - LINA sama nevidí projekt ‹project›, takže by nepoznala, kdy jsou tickety hotové. Dejte aplikaci přístup do projektu.
+- Servisnímu účtu v projektu ‹project› chybí ‹permissions›. Bez nich tickety nedostanou odkaz na stránku nebo termín — přidejte je ve schématu oprávnění projektu.
+- Aplikaci v projektu ‹project› chybí ‹permissions›. Bez nich tickety nedostanou odkaz na stránku nebo termín — přidejte je ve schématu oprávnění projektu.
+- Vám v projektu ‹project› chybí ‹permissions›, takže to tam za vás nesmí dělat ani tento proces.
 
 ## Termíny a připomínky
 

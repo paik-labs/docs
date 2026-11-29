@@ -32,7 +32,9 @@ Uložila je starší verze LINA ve tvaru, který současná nepřečte. Proces n
 Confluence odpověděla „příliš mnoho požadavků“, nebo neodpověděla. Nic se nestalo; zkuste to za minutu znovu.
 
 ### LINA na tomto siteu nemá platnou licenci, takže teď nic nedělá.
-Předplatné skončilo nebo nebylo obnoveno. Procesy se neposouvají a nic nového nezačne, dokud admin siteu LINA neobnoví ve *Správě aplikací*.
+Předplatné skončilo nebo nebylo obnoveno. Procesy se neposouvají a nic nového nezačne, dokud admin siteu LINA neobnoví ve *Správě aplikací*. Bez licence nejde otevřít ani historie procesů; dokud je LINA nainstalovaná, nic se nemaže.
+
+Odinstalace LINA smaže její data: nová instalace začíná prázdná (procesy i jejich historie jsou pryč; původní data umí Atlassian navázat zpět jen přes svou podporu, do 21 dní). Odznaky, které na stránkách zůstaly, zmizí, jakmile je někdo poprvé otevře.
 
 ### Mezitím proces posunul někdo jiný.
 Někdo jiný klikl ve stejnou chvíli. Panel se obnovil; podívejte se a zkuste to znovu.

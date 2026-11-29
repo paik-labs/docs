@@ -26,7 +26,7 @@ Stavy: *Draft*, *In review*, *Approved*, *Revision due* (platné), *Retired* (ne
 
 *Draft* → podproces *Proofreading* (povinný ticket „Proofread …“; skončí, když je hotový) → *Approve?*: *Approve* (končí jako *Approved*), nebo *Return* s komentářem (zpět na *Draft*).
 
-Zatímco korektor pracuje, odznak ukazuje *LINA · Proofread · Proofreading › Proofread*. Když je ticket hotový, postup se posune — LINA se to dozví z Jiry (viz [Brána](concepts.md#brána)).
+Zatímco korektor pracuje, odznak ukazuje *LINA · In proofreading · Proofreading › Proofread*; když podproces skončí, stav se změní na *Proofread*. Když je ticket hotový, postup se posune — LINA se to dozví z Jiry (viz [Brána](concepts.md#brána)).
 
 Stavy: *Draft*, *In proofreading*, *Proofread*, *Approved*.
 
@@ -78,7 +78,7 @@ Ukázka *Document lifecycle* krok za krokem (s českými názvy):
    - *Schválit?* → *Koncept*, popisek *Zamítnout*, **Volba této větve vyžaduje komentář**: **Nastavit stav** *Koncept*.
    - *Schváleno* → *Propadlé*: **Založit ticket** „Revize {page}“, povinný; **Nastavit stav** *K revizi*.
    - *Propadlé* → *Ponechat dokument?*
-   - *Ponechat dokument?* → *Koncept*, popisek *Revidovat*.
+   - *Ponechat dokument?* → *Koncept*, popisek *Revidovat*: **Nastavit stav** *Koncept*.
    - *Ponechat dokument?* → *Vyřazeno*, popisek *Vyřadit*, komentář povinný.
 4. **Uložit**, **Publikovat**.
 

@@ -97,7 +97,7 @@ LINA se nejdřív podívá do Jiry, jestli tam není ticket, který založila pr
 3. Pokud má šablona stavy dokumentu, vyberte **Stav dokumentu po ukončení**: nechat aktuální, nastavit jiný, nebo bez stavu.
 4. Klikněte na **Ukončit proces**.
 
-LINA ke každému otevřenému ticketu běhu přidá komentář, že proces skončil. Samotné tickety se nezavírají.
+LINA ke každému otevřenému ticketu běhu přidá komentář, že proces skončil, a historie každý takový ticket jmenuje. Samotné tickety se nezavírají.
 
 Kdo smí proces ukončit, určuje šablona. Pokud vy ne: *Šablona tohoto procesu dovoluje ukončit ho jen některým lidem.*
 

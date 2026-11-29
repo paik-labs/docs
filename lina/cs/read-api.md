@@ -27,7 +27,7 @@ Hodnota je v `results[0].value`:
 
 - Kdo stránku nevidí, dostane 404.
 - Stránka bez této vlastnosti zatím proces nemá, nebo se její proces od zavedení tohoto pole nezměnil.
-- Kopie stránky začíná s `{ "group": "none" }`.
+- Kopie stránky hodnotu nemá vůbec (LINA odstraní tu, kterou Confluence zkopíroval), pokud na kopii nezačne vlastní běh.
 - Hodnota je kopie zapisovaná po každé změně běhu; když Confluence zápis odmítne, zapíše ji znovu denní kontrola (může tedy až o den zaostat). Lidé, kteří smí stránku upravovat, by ji technicky mohli přepsat. Používejte ji pro reporty, ne pro rozhodování.
 - Klíč a názvy polí zůstanou, jak jsou; nová pole mohou přibýt.
 - Chcete-li najít mnoho stránek, nejdřív hledejte ([Hledání dokumentů podle stavu](find-documents-by-state.md)) a detail pak čtěte tady.

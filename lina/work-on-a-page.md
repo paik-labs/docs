@@ -97,7 +97,7 @@ LINA first looks in Jira for a ticket this very action created on this visit of 
 3. If the template has document states, choose **Document state after ending**: keep the current one, set another one, or no state.
 4. Click **End the process**.
 
-LINA adds a comment to every open ticket of the run that the process ended. The tickets themselves are not closed.
+LINA adds a comment to every open ticket of the run that the process ended, and the history names each ticket it told. The tickets themselves are not closed.
 
 The template decides who may end a process. If you may not: *The template of this process lets only some people end it.*
 

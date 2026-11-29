@@ -8,7 +8,7 @@ Proces zakládá tickety v Jiře pod *servisním účtem*, který určuje jeho �
 
 - Účty přidáte tlačítkem **Přidat…** a ze seznamu je zase odeberete.
 - Prázdný seznam: šablony servisní účet nemají a tickety zakládá LINA.
-- Servisní účet šablony smí nastavit jen admini Confluence.
+- Kdo nastavuje servisní účet šablony: u globálních šablon jen admini Confluence; u [šablon v prostorech](#šablony-v-prostorech) i admini prostoru — vždy jen z tohoto seznamu. Přidávejte jen účty, pod kterými smí tickety zakládat i admini prostoru.
 
 Proč servisní účet: tickety pak mají skutečného zadavatele a o tom, kde smí vznikat, rozhodují oprávnění toho účtu v Jiře. Šablonu, jejíž účet ze seznamu zmizí, nejde publikovat ani spustit — člověkem ani pravidlem startu —, dokud nezvolí jiný. Procesy, které už běží, doběhnou, jak začaly.
 

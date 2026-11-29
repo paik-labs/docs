@@ -28,7 +28,7 @@ On **Get started**:
 
 LINA creates:
 
-- a published template *Document lifecycle (sample)*, offered only in that space,
+- a published template *Document lifecycle (sample)*, offered only in that space and only to you,
 - a sample page, with you as the author,
 - a running process on it, which has already created a review ticket and now waits at *Review*.
 
@@ -41,7 +41,7 @@ Click **Open the sample page**.
 1. *The badge next to the page title* shows where the document is, for example *LINA · In review · Review*. Click it.
 2. The panel lists the review ticket, its status in Jira and *1 of 1 required tickets are not done*. There is nothing to click: the page waits.
 3. *Close the ticket in Jira* (move it to a *Done* status). Open the page again: the process has moved on to *Approve?*, where a person chooses *Approve* or *Reject*.
-4. Choose one. **Show history** tells who did what and when, including the ticket LINA created.
+4. Choose one — *Approve* ends the sample. **Show history** tells who did what and when, including the ticket LINA created.
 5. Open **View process flow** to see the drawing of the process and where the page is in it.
 6. In the space sidebar, open *Space apps* → LINA to see the [space overview](space-overview.md).
 
@@ -51,4 +51,4 @@ Click **Open the sample page**.
 - Let new pages get the process automatically: [Start a process automatically](start-automatically.md).
 - Decide what counts as a done ticket and who may skip the wait: [Space settings](space-settings.md).
 
-The sample is an ordinary page and template. Delete them when you no longer need them.
+The sample is an ordinary page and template. Delete them when you no longer need them, and close or delete the sample ticket in Jira.

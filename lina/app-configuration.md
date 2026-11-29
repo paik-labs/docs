@@ -8,7 +8,7 @@ A process creates its Jira tickets as the *service account* its template names, 
 
 - Add accounts with **Add…**, remove them from the list.
 - Empty list: templates have no service account and LINA creates the tickets.
-- Only Confluence admins can set a template's service account.
+- Who sets a template's service account: for global templates only Confluence admins; for [templates in spaces](#templates-in-spaces) also the space admins — always only from this list. Add only accounts you are happy for space admins to create tickets with.
 
 Why a service account: tickets then show a real reporter, and the account's Jira permissions decide where tickets may be created. A template whose account is removed from the list cannot be published or started — by a person or by a start rule — until it chooses another one. Processes already running finish as they started.
 

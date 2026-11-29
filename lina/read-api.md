@@ -27,7 +27,7 @@ The value is in `results[0].value`:
 
 - Someone who cannot see the page gets 404.
 - A page without the property has no process yet, or its process has not changed since this field was introduced.
-- A copy of a page starts with `{ "group": "none" }`.
+- A copy of a page has no value at all (LINA removes the one Confluence copied), unless the copy starts its own run.
 - The value is a copy written after every change of the run; if Confluence refuses a write, the daily check writes it again (so it may lag by up to a day). People who may edit the page could technically overwrite it. Use it for reports, not for decisions.
 - The key and field names stay as they are; new fields may be added.
 - To find many pages, search first ([Find documents by state](find-documents-by-state.md)), then read the detail here.

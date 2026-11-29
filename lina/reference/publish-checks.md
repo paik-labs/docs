@@ -58,6 +58,9 @@ The messages say what to fix. For the figures and fields they mention, see [Desi
 - Ticket "‹ticket›" in ‹project›: it takes the due date of the figure its line leads to, but Due date is not on the create screen of ‹type›. Add Due date to that screen in Jira, or untick copying the due date in the line action.
 - Ticket "‹ticket›" in ‹project›: the field "‹field›" has a value Jira does not offer here — pick it again.
 - LINA itself cannot see project ‹project›, so it could not tell when the tickets are done. Give the app access to the project.
+- The service account is missing ‹permissions› in project ‹project›. Without them the tickets get no link to the page or no due date — grant them in the project's permission scheme.
+- The app is missing ‹permissions› in project ‹project›. Without them the tickets get no link to the page or no due date — grant them in the project's permission scheme.
+- You are missing ‹permissions› in project ‹project›, so this process may not do that for you there.
 
 ## Due dates and reminders
 

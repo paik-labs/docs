@@ -8,7 +8,7 @@ The quickest start is a copy of a [sample template](examples.md#ready-made-sampl
 
 ![The template designer](assets/screens/designer.png)
 
-- *Left:* the list of templates. **Create** → **Create process** or **Create subprocess**. Each template has icon buttons for **View** (eye), **Edit** (pencil), **Copy** (two sheets), **Export** (arrow down) and **Delete** (bin); hover over an icon to see its name. **Search** above the list finds templates by name or description (upper / lower case and accents do not matter).
+- *Left:* the list of templates. **Create** → **Create process** or **Create subprocess**. Each template has icon buttons for **View** (eye), **Edit** (pencil), **Copy** (two sheets), **Export** (arrow down) and **Delete** (bin); hover over an icon to see its name. **Search** above the list finds templates by name or description (upper / lower case and accents do not matter). A badge says whether a template is a **Draft** or **Published v3** (which version runs).
 - *Middle:* the canvas, with the **Objects** palette. The double-arrow icon next to **Objects** opens all groups of the palette (**Expand all**) or folds them (**Collapse all**).
 - *Right:* **Selected object** — the properties of the figure or line you clicked. A click on a figure or line always switches to this tab.
 - *Top:* **Save** (keeps a draft) and **Publish** (checks the template and freezes it as a new version). Tabs **Document states** and **Settings** belong to the open template.
@@ -36,7 +36,7 @@ Drag a figure from the **Objects** palette onto the canvas. Hover over an object
 | **Branch end** | an End |
 | **Subprocess (choose template)** | runs a subprocess template; saved subprocesses are also listed by name under *Subprocesses* |
 
-To delete a figure or line, select it and press Delete (or **Delete** in the panel). Start cannot be deleted.
+To delete a figure or line, select it and press Delete (or **Delete** in the panel). The key removes everything selected; the panel button only the object the panel shows. Start cannot be deleted.
 
 ## Draw lines
 
@@ -110,7 +110,7 @@ In ticket fields and e-mail texts you can write:
 
 | Placeholder | Filled with |
 |---|---|
-| `{page}` | page title |
+| `{page}` | page title (if LINA cannot read it, "page" and the page id — the history and the panel say so) |
 | `{link}` | link to the page |
 | `{user}` | who made the step |
 | `{date}` | today |
@@ -134,7 +134,7 @@ A subprocess is a template of type **Subprocess** (**Create** → **Create subpr
 
 Tab **Settings** of a template:
 
-- **Service account** — the account that creates the tickets. Only Confluence admins can set it, and only from the [allowed list](app-configuration.md#allowed-service-accounts). Without it, LINA creates the tickets.
+- **Service account** — the account that creates the tickets. In global templates only Confluence admins can set it, in a space's templates also the space admins — always only from the [allowed list](app-configuration.md#allowed-service-accounts). Without it, LINA creates the tickets.
 - **Who may start and end this process** — for **Start** and **End** separately: **Anyone who can see the page**, **Anyone who can edit the page**, or **Only these people and groups**. Space admins may always start and end. People who may not start a template do not see it on the page. This applies after **Save**, without publishing.
 
 ## Save and publish
@@ -143,7 +143,7 @@ Tab **Settings** of a template:
 - **Discard changes** throws away what you changed since the last **Save** and shows the last saved version again — handy after an accidental delete. LINA asks first; **Keep editing** goes back without discarding. There is no step-by-step undo.
 - **Publish** checks the saved template and freezes it as a new version. If something is missing, LINA lists what and where — for example *The line "Manual fork 1 → End" from the manual fork needs a label.* All checks are listed in [Publishing checks](reference/publish-checks.md). The figures and lines named in the list are marked red on the canvas until you change something. A problem with a document state (no name, no group, the same name twice) marks the **Document states** tab red instead.
 - Publishing also checks access in Jira: that the account creating tickets may create them in the project, that the issue type exists, and that mandatory fields are filled. It names what is missing.
-- If someone else saved the template in the meantime, LINA refuses to overwrite it — reload first.
+- If someone else saved the template in the meantime, LINA refuses to overwrite it — reload first. To keep your changes, click **Download my version** first and **Import…** the file as a new draft.
 
 Runs that already started keep the version they started with.
 
@@ -156,9 +156,9 @@ Runs that already started keep the version they started with.
 
 Use a file to back up your templates or to bring the same process to another Confluence site.
 
-- **Export** (arrow down on a template) downloads the template as a JSON file, together with the subprocess templates it uses.
-- **Export all** above the list downloads every template of this place in one file: in the app administration the global templates, in *Space settings* → *LINA* the templates of that space. Sample templates and global templates shown in a space are not included — copy them first.
-- **Import…** reads such a file and adds each template as a new *draft*; nothing is published by itself. A template whose name is taken gets "(imported)" at the end. Subprocess figures point at the subprocess templates imported with them.
+- **Export** (arrow down on a template) downloads the template as a JSON file, together with the subprocess templates it uses. The file has the *saved* version: with unsaved changes in the open template, LINA asks first (**The open template has unsaved changes. The file gets its last saved version. Export anyway?**) — **Save** before you export.
+- **Export all** above the list downloads every template of this place in one file: in the app administration the global templates, in *Space settings* → *LINA* the templates of that space. Sample templates and global templates shown in a space are not included — copy them first. One file holds at most 200 templates and 20 MB — the limit of **Import…**; over it, export the templates one by one. Template names are at most 200 characters.
+- **Import…** reads such a file and adds each template as a new *draft*; nothing is published by itself. A template whose name is taken gets "(imported)" at the end. Subprocess figures point at the subprocess templates imported with them. If an import stops halfway (the page closed, the connection lost), importing the file again makes a second set of drafts: first delete the drafts the stopped import made — the processes, then the subprocesses they use — and import again.
 
 What the file carries: the name, description, scope, who may start and end, the drawing and the states. What it does not: the service account, the owner, published versions and running processes. Jira projects, people and spaces in the drawing stay as they were — on another site check them before you publish. Publishing checks the Jira side of the ticket actions — project, issue type, mandatory fields, and fields or options this site does not have (the line panel marks those with **Remove**) — but not people and spaces. A start rule (*On a page event*) loses its space and parent page on import — they belong to the site the file came from; choose them again before you publish. In a space, an imported template is always scoped to that space.
 

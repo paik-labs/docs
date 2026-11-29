@@ -53,4 +53,4 @@ Templates can also wait for a person's decision, branch, and wait for due dates 
 | *Confluence administration* → *Apps* → LINA | [templates](design-a-template.md), [configuration](app-configuration.md), [Get started](getting-started.md) | Confluence admins |
 | The *Source document* panel on a Jira ticket | [which document a ticket belongs to](jira.md) | everyone who can see the ticket |
 
-LINA works in English, Czech, German, French, Russian and Simplified Chinese, following the language in each user's Atlassian profile.
+LINA works in English, Czech, German, French, Russian and Simplified Chinese, following the language in each user's Atlassian profile. What LINA writes itself stays in English: its comments on pages and tickets, and the messages about failed actions in the panel and the history. Ticket and e-mail texts are as the template's author wrote them.

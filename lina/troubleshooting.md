@@ -32,7 +32,9 @@ An older version of LINA saved it in a form the current one does not read. The p
 Confluence answered "too many requests" or did not answer. Nothing happened; try again in a minute.
 
 ### LINA has no valid licence on this site, so it does nothing right now.
-The subscription ended or was not renewed. Processes do not move and nothing new starts until a site admin renews LINA in *Manage apps*.
+The subscription ended or was not renewed. Processes do not move and nothing new starts until a site admin renews LINA in *Manage apps*. Without a licence the history of the processes cannot be opened either; nothing is deleted while LINA stays installed.
+
+Uninstalling LINA removes its data: a new installation starts empty (the processes and their history are gone; Atlassian can link the old data back only through its support, within 21 days). Badges left on pages from before disappear the first time someone opens them.
 
 ### Someone moved the process in the meantime.
 Someone else clicked at the same time. The panel is refreshed; look and try again.

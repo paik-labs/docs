@@ -18,7 +18,7 @@ Příklad — specifikace. Schvalovatel v Confluence specifikaci schválí. LINA
 
 Šablony umějí i čekat na rozhodnutí člověka, větvit se a čekat na termíny — směrnice třeba rok po schválení dostane revizní ticket. Šablony bez Jiry běží jen v Confluence.
 
-Tohle je česká verze dokumentace. Snímky obrazovky jsou z anglické verze aplikace; LINA mluví jazykem, který má každý uživatel nastavený v profilu Atlassianu.
+Tohle je česká verze dokumentace. Snímky obrazovky jsou z anglické verze aplikace; LINA mluví jazykem, který má každý uživatel nastavený v profilu Atlassianu (kromě textů, které píše sama — viz níž).
 
 ## Co hledáte
 
@@ -55,4 +55,4 @@ Tohle je česká verze dokumentace. Snímky obrazovky jsou z anglické verze apl
 | *Confluence administration* → *Apps* → LINA | [šablony](design-a-template.md), [konfigurace](app-configuration.md), [Začínáme](getting-started.md) | admini Confluence |
 | Panel *Source document* na ticketu v Jiře | [ke kterému dokumentu ticket patří](jira.md) | každý, kdo ticket vidí |
 
-LINA umí anglicky, česky, německy, francouzsky, rusky a zjednodušenou čínštinou — podle jazyka v profilu Atlassianu každého uživatele.
+LINA umí anglicky, česky, německy, francouzsky, rusky a zjednodušenou čínštinou — podle jazyka v profilu Atlassianu každého uživatele. Co LINA píše sama, zůstává anglicky: její komentáře na stránkách a ticketech a hlášky o selhaných akcích v panelu a v historii. Texty ticketů a e-mailů jsou takové, jak je napsal autor šablony.
