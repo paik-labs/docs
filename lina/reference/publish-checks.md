@@ -60,6 +60,9 @@ The messages say what to fix. For the figures and fields they mention, see [Desi
 - LINA itself cannot see project ‹project›, so it could not tell when the tickets are done. Give the app access to the project.
 - The service account is missing ‹permissions› in project ‹project›. Without them the tickets get no link to the page or no due date — grant them in the project's permission scheme.
 - The app is missing ‹permissions› in project ‹project›. Without them the tickets get no link to the page or no due date — grant them in the project's permission scheme.
+- Jira did not let you check ‹permissions› in project ‹project› (no access to the project's permissions). Make sure the account can browse the project, then publish again.
+- Jira did not let the service account check ‹permissions› in project ‹project› (no access to the project's permissions). Make sure the account can browse the project, then publish again.
+- Jira did not let the app check ‹permissions› in project ‹project› (no access to the project's permissions). Make sure the account can browse the project, then publish again.
 - You are missing ‹permissions› in project ‹project›, so this process may not do that for you there.
 
 ## Due dates and reminders

@@ -60,6 +60,9 @@ Hlášky říkají, co opravit. Figury a pole, o kterých mluví, popisuje [Náv
 - LINA sama nevidí projekt ‹project›, takže by nepoznala, kdy jsou tickety hotové. Dejte aplikaci přístup do projektu.
 - Servisnímu účtu v projektu ‹project› chybí ‹permissions›. Bez nich tickety nedostanou odkaz na stránku nebo termín — přidejte je ve schématu oprávnění projektu.
 - Aplikaci v projektu ‹project› chybí ‹permissions›. Bez nich tickety nedostanou odkaz na stránku nebo termín — přidejte je ve schématu oprávnění projektu.
+- Jira nedovolila ověřit ‹permissions› pro vás v projektu ‹project› (bez přístupu k oprávněním projektu). Zkontrolujte, že účet projekt vidí, a publikujte znovu.
+- Jira nedovolila ověřit ‹permissions› pro servisní účet v projektu ‹project› (bez přístupu k oprávněním projektu). Zkontrolujte, že účet projekt vidí, a publikujte znovu.
+- Jira nedovolila ověřit ‹permissions› pro aplikaci v projektu ‹project› (bez přístupu k oprávněním projektu). Zkontrolujte, že účet projekt vidí, a publikujte znovu.
 - Vám v projektu ‹project› chybí ‹permissions›, takže to tam za vás nesmí dělat ani tento proces.
 
 ## Termíny a připomínky

@@ -55,4 +55,4 @@ Tohle je česká verze dokumentace. Snímky obrazovky jsou z anglické verze apl
 | *Confluence administration* → *Apps* → LINA | [šablony](design-a-template.md), [konfigurace](app-configuration.md), [Začínáme](getting-started.md) | admini Confluence |
 | Panel *Source document* na ticketu v Jiře | [ke kterému dokumentu ticket patří](jira.md) | každý, kdo ticket vidí |
 
-LINA umí anglicky, česky, německy, francouzsky, rusky a zjednodušenou čínštinou — podle jazyka v profilu Atlassianu každého uživatele. Co LINA píše sama, zůstává anglicky: její komentáře na stránkách a ticketech a hlášky o selhaných akcích v panelu a v historii. Texty ticketů a e-mailů jsou takové, jak je napsal autor šablony.
+LINA umí anglicky a česky — podle jazyka v profilu Atlassianu každého uživatele; s jiným jazykem je anglicky. Co LINA píše sama, zůstává anglicky: její komentáře na stránkách a ticketech a hlášky o selhaných akcích v panelu a v historii. Texty ticketů a e-mailů jsou takové, jak je napsal autor šablony.
