@@ -82,7 +82,7 @@ Konec, kde není nic zaškrtnuté, ukončí proces hned, jak tam dojde. Konec v 
 
 ## Akce na čáře
 
-1. Vyberte akci v paletě (**Založit ticket**, **Poslat e-mail**, **Nastavit stav**) a klikněte na čáru. Nebo čáru vyberte a použijte **Přidat** v části **Akce na této čáře**.
+1. Vyberte akci v paletě (**Založit ticket**, **Poslat e-mail**, **Nastavit stav**, **Upravit štítky**) a klikněte na čáru. Nebo čáru vyberte a použijte **Přidat** v části **Akce na této čáře**.
 2. Akci vyplňte ve **Vybraný objekt**.
 
 Akce na první čáře (ze Startu) proběhnou při spuštění procesu.
@@ -103,6 +103,18 @@ Napište **Text** a vyberte lidi v poli **Zmínit**. LINA text zapíše jako kom
 ### Nastavit stav
 
 Vyberte **Stav**. Viz [Stavy dokumentu](document-states.md).
+
+### Upravit štítky
+
+V **Co udělat** zvolte **Přidat štítky**, **Odebrat štítky** nebo **Odebrat všechny štítky** a napište **Štítky** oddělené čárkou nebo mezerou (nejvýš 20). LINA změní štítky stránky sama za sebe, když proces jde po čáře:
+
+- **Přidat štítky** ponechá štítky, které stránka už má.
+- **Odebrat štítky** odebere vypsané; štítek, který stránka nemá, přeskočí.
+- **Odebrat všechny štítky** odebere všechny štítky stránky kromě osobních, nejvýš 100.
+
+Štítky jsou malými písmeny a nesmějí obsahovat mezery ani znaky `: ; , . ? & [ ] ( ) # ^ * @ ! /` — návrhář i publikace řeknou, který štítek je špatně. Když Confluence změnu odmítne (například LINA nesmí stránku upravovat), historie to řekne a proces pokračuje.
+
+Štítky proces nikdy nespustí, nerestartují ani nezmění — ani štítek, na který se dívá [automatický start](start-automatically.md) šablony: ten se kontroluje jen při vzniku stránky.
 
 ### Zástupné značky
 

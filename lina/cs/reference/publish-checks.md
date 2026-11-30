@@ -90,6 +90,8 @@ Hlášky říkají, co opravit. Figury a pole, o kterých mluví, popisuje [Náv
 
 ## Servisní účet a mazání
 
+- Akce se štítky „‹název›“ nemá žádný štítek.
+- Akce se štítky „‹název›“: „‹label›“ Confluence jako štítek nepřijme (bez mezer a bez znaků : ; , . ? & [ ] ( ) # ^ * @ ! /).
 - ‹where›: příliš dlouhé nebo velké — nejvýš ‹max›.
 - ‹where›: tato hodnota není platná.
 - Proces „‹process›“: ‹text›

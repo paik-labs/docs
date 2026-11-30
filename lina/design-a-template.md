@@ -82,7 +82,7 @@ Lines may lead back to an earlier figure, for example *Reject* back to *Draft*. 
 
 ## Add actions to a line
 
-1. Pick an action in the palette (**Create ticket**, **Send e-mail**, **Set state**) and click a line. Or select the line and use **Add** under **Actions on this line**.
+1. Pick an action in the palette (**Create ticket**, **Send e-mail**, **Set state**, **Change labels**) and click a line. Or select the line and use **Add** under **Actions on this line**.
 2. Fill the action in **Selected object**.
 
 Actions on the first line (from Start) run when the process starts.
@@ -103,6 +103,18 @@ Write **Text** and choose people under **Mention**. LINA writes the text as a co
 ### Set state
 
 Choose the **State**. See [Document states](document-states.md).
+
+### Change labels
+
+Under **What to do** choose **Add labels**, **Remove labels** or **Remove all labels**, and type the **Labels**, separated by commas or spaces (at most 20). LINA changes the page's labels as itself when the process takes the line:
+
+- **Add labels** keeps the labels the page already has.
+- **Remove labels** removes the listed ones; a label the page does not have is skipped.
+- **Remove all labels** removes every label of the page except personal ones, up to 100.
+
+Labels are lowercase and cannot contain spaces or any of `: ; , . ? & [ ] ( ) # ^ * @ ! /` — the designer and publishing say which label is wrong. If Confluence refuses the change (for example LINA may not edit the page), the history says so and the process goes on.
+
+Labels never start, restart or change a process — not even a label a template's [automatic start](start-automatically.md) looks for: that is checked only when a page is created.
 
 ### Placeholders
 

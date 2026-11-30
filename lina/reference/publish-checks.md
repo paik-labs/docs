@@ -90,6 +90,8 @@ The messages say what to fix. For the figures and fields they mention, see [Desi
 
 ## Service account and deleting
 
+- The labels action "‹name›" has no labels.
+- The labels action "‹name›": "‹label›" is not a label Confluence takes (no spaces and none of : ; , . ? & [ ] ( ) # ^ * @ ! /).
 - ‹where›: too long or too large — at most ‹max›.
 - ‹where›: this value is not valid.
 - Process "‹process›": ‹text›

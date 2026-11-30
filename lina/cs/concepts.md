@@ -33,6 +33,7 @@ Akce patří na čáry, ne na figury. Proběhnou, když proces jde po čáře.
 | **Založit ticket** | založí issue v Jiře z formuláře načteného z Jiry (projekt, typ issue, pole formuláře pro založení). Ticket odkazuje zpět na stránku. Ticket může být *povinný*: Podmínka nebo Konec, které čekají na tickety, pak dokument nepustí dál, dokud není hotový. |
 | **Poslat e-mail** | napíše na stránku komentář se zmínkou vybraných lidí; Confluence jim pošle e-mail. |
 | **Nastavit stav** | nastaví [stav dokumentu](document-states.md), například *Schváleno*. |
+| **Upravit štítky** | přidá nebo odebere štítky stránky, například `schvaleno`, aby šly stránky podle štítku najít a filtrovat. |
 
 Texty akcí mohou obsahovat zástupné značky jako `{page}` nebo `{due}` — viz [Návrh šablony procesu](design-a-template.md#zástupné-značky).
 

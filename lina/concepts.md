@@ -33,6 +33,7 @@ Actions sit on lines, not on figures. They run when the process takes the line.
 | **Create ticket** | creates a Jira issue from a form loaded from Jira (project, issue type, fields of the create screen). The ticket links back to the page. A ticket can be *required*: then a Condition or End that waits for tickets does not let the document on until it is done. |
 | **Send e-mail** | writes a comment on the page that mentions the chosen people; Confluence e-mails them. |
 | **Set state** | sets the [document state](document-states.md), for example *Approved*. |
+| **Change labels** | adds or removes labels of the page, for example `approved`, so pages can be found and filtered by label. |
 
 Texts of actions can contain placeholders such as `{page}` or `{due}` — see [Design a process template](design-a-template.md#placeholders).
 
