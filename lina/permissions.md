@@ -1,6 +1,28 @@
-# Permissions
+# Licence and permissions
 
 LINA follows Confluence and Jira permissions. It never shows a page to someone who could not open it in Confluence.
+
+## Licence
+
+- *One licence for the whole site.* LINA is licensed for all users of your site, like other Marketplace apps — there is no separate list of LINA users to keep. The price is on the LINA listing on the Atlassian Marketplace.
+- *You pay through Atlassian*, with your Atlassian subscription, like your other apps.
+- *People who only work in Jira need nothing from LINA.* They work on their tickets in Jira; when they finish a required ticket, the document moves on.
+- *The licence does not decide who may do what.* Everyone is covered; what a person may do in LINA is set by the [roles](#roles) below.
+- *Without a valid licence* LINA does nothing, and its screens say: **LINA has no valid licence on this site, so it does nothing right now. Ask a site admin to renew it in Manage apps.**
+
+## Roles
+
+Where LINA asks for people, you can choose groups too — so a role can follow a Confluence group you already keep.
+
+| Role | Who | What they do in LINA | Where it is set |
+|---|---|---|---|
+| Confluence admin | Confluence admins | global templates, **Allowed service accounts**, app configuration | Confluence |
+| Space admin | admins of a space | space settings, templates of the space (if allowed), start and end any process in the space, continue anyway by default | Confluence |
+| Starts and ends the process | people and groups the template names, or everyone who can see or edit the page | start a process on a page, end it early | the template: **Who may start and end this process** |
+| Continues anyway | people and groups the space names; by default space admins | move a document on although its tickets or due date are not there yet | space settings: **Who may continue anyway** |
+| Service account | an account from the allowed list | LINA creates the template's tickets as this account | app configuration: **Allowed service accounts**, then the template |
+| Anyone who can see the page | page readers | see the state, what the step waits for and the history; choose a branch, confirm a step, enter a due date | page permissions in Confluence |
+| Ticket assignee | whoever works on the ticket in Jira | works in Jira only; finishing a required ticket moves the document on | Jira |
 
 ## Who may do what
 

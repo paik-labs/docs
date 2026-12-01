@@ -37,7 +37,7 @@ Templates can also wait for a person's decision, branch, and wait for due dates 
 | find all approved or no longer valid documents | [Find documents by state](find-documents-by-state.md) |
 | read a page's state from a script or report | [Read the state of a page (API)](read-api.md) |
 | set up service accounts, templates in spaces, retention | [App configuration](app-configuration.md) |
-| know who may do what | [Permissions](permissions.md) |
+| know how LINA is licensed and who may do what | [Licence and permissions](permissions.md) |
 | know what happens when a page is copied, moved or deleted | [Copy, move and delete pages](pages-copy-move-delete.md) |
 | start from a ready-made process (approval, proofreading, specification → Jira, decision record) | [Sample templates](examples.md#ready-made-sample-templates) |
 | build a common process step by step | [Examples](examples.md#draw-it-yourself) |

@@ -39,7 +39,7 @@ Tohle je česká verze dokumentace. Snímky obrazovky jsou z anglické verze apl
 | najít všechny schválené nebo už neplatné dokumenty | [Hledání dokumentů podle stavu](find-documents-by-state.md) |
 | číst stav stránky ze skriptu nebo reportu | [Čtení stavu stránky (API)](read-api.md) |
 | nastavit servisní účty, šablony v prostorech, uchovávání dat | [Konfigurace aplikace](app-configuration.md) |
-| vědět, kdo smí co | [Oprávnění](permissions.md) |
+| vědět, jak se LINA licencuje a kdo smí co | [Licence a oprávnění](permissions.md) |
 | vědět, co se stane při kopii, přesunu nebo smazání stránky | [Kopírování, přesun a mazání stránek](pages-copy-move-delete.md) |
 | začít od hotového procesu (schvalování, korektura, specifikace → Jira, záznam rozhodnutí) | [Ukázkové šablony](examples.md#hotové-ukázkové-šablony) |
 | postavit běžný proces krok za krokem | [Příklady](examples.md#nakreslete-si-to-sami) |

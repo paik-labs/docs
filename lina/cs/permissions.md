@@ -1,6 +1,28 @@
-# Oprávnění
+# Licence a oprávnění
 
 LINA se řídí oprávněními Confluence a Jiry. Nikdy neukáže stránku někomu, kdo by ji v Confluence nemohl otevřít.
+
+## Licence
+
+- *Jedna licence na celý site.* LINA se licencuje pro všechny uživatele vašeho siteu, jako ostatní aplikace z Marketplace — žádný zvláštní seznam uživatelů LINA se nevede. Cenu najdete v nabídce LINA na Atlassian Marketplace.
+- *Platíte přes Atlassian*, se svým předplatným Atlassianu, stejně jako ostatní aplikace.
+- *Kdo pracuje jen v Jiře, od LINA nic nepotřebuje.* Na ticketech pracuje v Jiře; když dokončí povinný ticket, dokument se posune.
+- *Licence nerozhoduje, kdo smí co.* Pokrytý je každý; co kdo v LINA smí, určují [role](#role) níž.
+- *Bez platné licence* LINA nic nedělá a její obrazovky to řeknou: **LINA na tomto siteu nemá platnou licenci, takže teď nic nedělá. Požádejte admina siteu, ať ji obnoví ve Správě aplikací.**
+
+## Role
+
+Kde LINA chce vybrat lidi, můžete vybrat i skupiny — role tak může kopírovat skupinu Confluence, kterou už udržujete.
+
+| Role | Kdo | Co v LINA dělá | Kde se nastavuje |
+|---|---|---|---|
+| Admin Confluence | admini Confluence | globální šablony, **Povolené servisní účty**, konfigurace aplikace | Confluence |
+| Admin prostoru | admini prostoru | nastavení prostoru, šablony prostoru (pokud jsou dovolené), spustit a ukončit kterýkoli proces v prostoru, ve výchozím stavu i přesto pokračovat | Confluence |
+| Spouští a ukončuje proces | lidé a skupiny, které jmenuje šablona, nebo každý, kdo stránku vidí či smí upravit | spustit proces na stránce, předčasně ho ukončit | šablona: **Kdo smí tento proces spustit a ukončit** |
+| Přesto pokračuje | lidé a skupiny, které jmenuje prostor; ve výchozím stavu admini prostoru | posunout dokument, i když tickety nebo termín ještě nejsou splněné | nastavení prostoru: **Kdo smí přesto pokračovat** |
+| Servisní účet | účet ze seznamu povolených | LINA pod ním zakládá tickety šablony | konfigurace aplikace: **Povolené servisní účty**, pak šablona |
+| Kdokoli, kdo stránku vidí | čtenáři stránky | vidí stav, na co krok čeká, a historii; vybírá větev, potvrzuje krok, zadává termín | oprávnění stránky v Confluence |
+| Řešitel ticketu | kdo na ticketu pracuje v Jiře | pracuje jen v Jiře; dokončením povinného ticketu posune dokument | Jira |
 
 ## Kdo smí co
 
