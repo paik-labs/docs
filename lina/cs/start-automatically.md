@@ -25,7 +25,7 @@ Co proces nikdy nespustí: pozdější přidání štítku, přesun stránky, p�
 
 - Nová stránka, která podmínky splní, má během pár sekund běžící proces. Historie ukáže jako toho, kdo proces spustil, **LINA (pravidlo)** spolu s člověkem, který stránku vytvořil — například *LINA (pravidlo) spustila proces: stránku vytvořil(a) Jana Nováková*.
 - Pokud na stránce už proces běží, nestane se nic.
-- Štítky přidané při psaní stránky, před jejím publikováním, se počítají. Štítek přidaný po publikování ne.
+- Štítky přidané při psaní stránky, před jejím publikováním, se počítají. Štítek přidaný po publikování ne. V editoru otevřete *Podrobnosti* (*Details*, ikona ⓘ u pravého okraje stránky) a klikněte na *+* u *Štítky* (*Labels*).
 - Oprávnění ke spuštění v šabloně (**Kdo smí tento proces spustit a ukončit**) se na pravidlo nevztahují.
 
 ## Dobré vědět
