@@ -35,6 +35,10 @@ Process history of finished processes is deleted after the period set in the App
 
 We do not sell or share data with anyone. Atlassian hosts and processes the data as the platform provider; see the [Atlassian Privacy Policy](https://www.atlassian.com/legal/privacy-policy).
 
-## 6. Contact
+## 6. Your rights
+
+Under the General Data Protection Regulation (GDPR) you have the right to access the personal data we hold about you, to have it corrected or erased, to restrict or object to its processing, and to data portability. Most data the App uses lives in your Atlassian site and is managed by your site administrators; for data we hold (technical logs, licensing information), write to support@paiklabs.com. You may also lodge a complaint with a supervisory authority — in the Czech Republic the Office for Personal Data Protection (Úřad pro ochranu osobních údajů, [uoou.gov.cz](https://uoou.gov.cz)).
+
+## 7. Contact
 
 Questions about privacy: support@paiklabs.com

@@ -22,7 +22,7 @@ The App runs entirely on Atlassian's infrastructure. How it handles data is desc
 
 ## 4. Support and changes
 
-We provide support by e-mail at support@paiklabs.com. We may update the App, including adding or changing features; Atlassian delivers updates automatically.
+We provide support by e-mail at support@paiklabs.com, in English and Czech, on working days (Monday to Friday, Czech public holidays excepted). We aim to answer by the next working day; at the latest we respond to critical issues within 24 hours and to other issues within 5 working days. We may update the App, including adding or changing features; Atlassian delivers updates automatically.
 
 ## 5. No warranty
 
@@ -30,7 +30,7 @@ The App is provided "as is". To the extent permitted by law, we give no warranty
 
 ## 6. Limitation of liability
 
-To the extent permitted by law, our total liability for any claim related to the App is limited to the fees you paid for the App in the 12 months before the claim. We are not liable for indirect or consequential damages, lost profits or lost data.
+To the extent permitted by law, our total liability for any claim related to the App is limited to the fees you paid for the App in the 12 months before the claim. We are not liable for indirect or consequential damages, lost profits or lost data. These limits do not apply to damage caused intentionally or through gross negligence, or where the law does not allow liability to be limited.
 
 ## 7. Termination
 
@@ -42,4 +42,4 @@ These terms are governed by the laws of the Czech Republic, excluding the UN Con
 
 ## 9. Changes to these terms
 
-We may update these terms. The current version is always published at this address with its date.
+We may update these terms. The current version is always published at this address with its date. We will announce material changes at least 30 days before they take effect, by e-mail to the technical contact of your Atlassian Marketplace licence. If you do not agree with a change, you may stop using the App and uninstall it before the change takes effect.
