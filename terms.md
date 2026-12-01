@@ -2,9 +2,11 @@
 
 > **Draft — not yet in effect.** Last updated: 20 November 2026.
 
-These terms apply to **LINA** (the "App"), provided by Paik Labs ("we") through the Atlassian Marketplace, and to the customer who installs it ("you").
+These terms apply to **LINA** (the "App"), provided by Petr Kučera, trading as PaikLabs ("we") through the Atlassian Marketplace, and to the customer who installs it ("you").
 
-**Provider:** [legal name, company ID and address — to be completed]
+**Provider:** Petr Kučera, trading as PaikLabs, a sole trader registered in the Czech Republic, company ID (IČO) 09584439, Ivaň 111, 798 23 Ivaň, Czech Republic. Contact: support@paiklabs.com.
+
+The App is intended for businesses and organisations, not for consumers.
 
 ## 1. Licence
 
@@ -36,7 +38,7 @@ These terms end when your licence ends or when you uninstall the App. We may end
 
 ## 8. Governing law
 
-These terms are governed by the laws of the Czech Republic. [To be confirmed]
+These terms are governed by the laws of the Czech Republic, excluding the UN Convention on Contracts for the International Sale of Goods. Disputes will be decided by the competent courts of the Czech Republic.
 
 ## 9. Changes to these terms
 

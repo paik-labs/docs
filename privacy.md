@@ -2,7 +2,9 @@
 
 > **Draft — not yet in effect.** Last updated: 20 November 2026.
 
-This policy describes how **LINA** (the "App"), an app for Atlassian Confluence and Jira Cloud provided by Paik Labs ("we"), handles data.
+This policy describes how **LINA** (the "App"), an app for Atlassian Confluence and Jira Cloud provided by Petr Kučera, trading as PaikLabs ("we"), handles data.
+
+**Provider:** Petr Kučera, trading as PaikLabs, a sole trader registered in the Czech Republic, company ID (IČO) 09584439, Ivaň 111, 798 23 Ivaň, Czech Republic. Contact: support@paiklabs.com.
 
 ## 1. Where the App runs
 
