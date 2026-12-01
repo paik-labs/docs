@@ -5,7 +5,7 @@ LINA se řídí oprávněními Confluence a Jiry. Nikdy neukáže stránku něko
 ## Licence
 
 - *Jedna licence na celý site.* LINA se licencuje pro všechny uživatele vašeho siteu, jako ostatní aplikace z Marketplace — žádný zvláštní seznam uživatelů LINA se nevede. Cenu najdete v nabídce LINA na Atlassian Marketplace.
-- *Platíte přes Atlassian*, se svým předplatným Atlassianu, stejně jako ostatní aplikace.
+- *Platíte přes Atlassian*, se svým předplatným Atlassianu, stejně jako ostatní aplikace — měsíčně, nebo ročně, stejně jako Confluence.
 - *Kdo pracuje jen v Jiře, od LINA nic nepotřebuje.* Na ticketech pracuje v Jiře; když dokončí povinný ticket, dokument se posune.
 - *Licence nerozhoduje, kdo smí co.* Pokrytý je každý; co kdo v LINA smí, určují [role](#role) níž.
 - *Bez platné licence* LINA nic nedělá a její obrazovky to řeknou: **LINA na tomto siteu nemá platnou licenci, takže teď nic nedělá. Požádejte admina siteu, ať ji obnoví ve Správě aplikací.**

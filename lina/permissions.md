@@ -5,7 +5,7 @@ LINA follows Confluence and Jira permissions. It never shows a page to someone w
 ## Licence
 
 - *One licence for the whole site.* LINA is licensed for all users of your site, like other Marketplace apps — there is no separate list of LINA users to keep. The price is on the LINA listing on the Atlassian Marketplace.
-- *You pay through Atlassian*, with your Atlassian subscription, like your other apps.
+- *You pay through Atlassian*, with your Atlassian subscription, like your other apps — monthly or annually, the same as your Confluence.
 - *People who only work in Jira need nothing from LINA.* They work on their tickets in Jira; when they finish a required ticket, the document moves on.
 - *The licence does not decide who may do what.* Everyone is covered; what a person may do in LINA is set by the [roles](#roles) below.
 - *Without a valid licence* LINA does nothing, and its screens say: **LINA has no valid licence on this site, so it does nothing right now. Ask a site admin to renew it in Manage apps.**
