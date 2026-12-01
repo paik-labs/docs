@@ -1,6 +1,6 @@
 # Terms of use
 
-> **Draft — not yet in effect.** Last updated: 20 November 2026.
+> **Draft — not yet in effect.** Last updated: 1 December 2026.
 
 These terms apply to **LINA** (the "App"), provided by Petr Kučera, trading as PaikLabs ("we") through the Atlassian Marketplace, and to the customer who installs it ("you").
 

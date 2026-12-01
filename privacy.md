@@ -1,6 +1,6 @@
 # Privacy policy
 
-> **Draft — not yet in effect.** Last updated: 20 November 2026.
+> **Draft — not yet in effect.** Last updated: 1 December 2026.
 
 This policy describes how **LINA** (the "App"), an app for Atlassian Confluence and Jira Cloud provided by Petr Kučera, trading as PaikLabs ("we"), handles data.
 
