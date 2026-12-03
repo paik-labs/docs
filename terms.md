@@ -28,11 +28,11 @@ The Product records who did what and when in a process, but it is not a certifie
 
 ## 5. Security Measures (Section 3.2)
 
-Customer Data stays in Customer's Atlassian site and in Atlassian Forge Storage of that site, protected by Atlassian's security measures. We operate no servers of our own and have no access to Customer Data in Forge Storage. Our access is limited to the technical logs and licensing information Atlassian makes available to app providers, described in our [Privacy policy](privacy.md).
+Customer Data stays in Customer's Atlassian site and in Atlassian Forge Storage of that site, protected by Atlassian's security measures. We operate no servers of our own and have no access to Customer Data in Forge Storage. Our access is limited to the technical logs and licensing information Atlassian makes available to app providers, described in our [Privacy policy](https://www.paiklabs.com/privacy/).
 
 ## 6. Data protection (Section 3.3)
 
-How the Product handles data is described in our [Privacy policy](privacy.md). No Data Protection Addendum is identified by default. If Customer needs one under the GDPR, write to support@paiklabs.com and we will agree one with Customer.
+How the Product handles data is described in our [Privacy policy](https://www.paiklabs.com/privacy/). No Data Protection Addendum is identified by default. If Customer needs one under the GDPR, write to support@paiklabs.com and we will agree one with Customer.
 
 ## 7. Data export and deletion (Section 12.4)
 
