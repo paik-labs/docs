@@ -33,7 +33,6 @@ Akce patří na čáry, ne na figury. Proběhnou, když proces jde po čáře.
 | **Založit ticket** | založí issue v Jiře z formuláře načteného z Jiry (projekt, typ issue, pole formuláře pro založení). Ticket odkazuje zpět na stránku. Ticket může být *povinný*: Podmínka nebo Konec, které čekají na tickety, pak dokument nepustí dál, dokud není hotový. |
 | **Poslat e-mail** | napíše na stránku komentář se zmínkou vybraných lidí; Confluence jim pošle e-mail. |
 | **Nastavit stav** | nastaví [stav dokumentu](document-states.md), například *Schváleno*. |
-| **Upravit štítky** | přidá nebo odebere štítky stránky, například `schvaleno`, aby šly stránky podle štítku najít a filtrovat. |
 
 Texty akcí mohou obsahovat zástupné značky jako `{page}` nebo `{due}` — viz [Návrh šablony procesu](design-a-template.md#zástupné-značky).
 
@@ -41,7 +40,7 @@ Texty akcí mohou obsahovat zástupné značky jako `{page}` nebo `{due}` — vi
 
 Podmínce nebo Konci, které čekají, se říká brána. LINA ji vyhodnocuje *ve chvíli, kdy se někdo nebo něco pokusí pokračovat*: tickety čte z Jiry právě v tu chvíli. Když něco chybí, panel na stránce přesně řekne co: který ticket není hotový, který termín ještě neuplynul.
 
-- Bez volby **Člověk potvrdí (klikne Pokračovat)** LINA proces posune, jakmile všechno platí — ve chvíli, kdy se podívá: když jí Jira dá vědět o změně ticketu, nebo když někdo na stránce otevře panel LINA. Denní kontrola se navíc dívá na běhy po termínu a týden na běhy, u kterých LINA zkusila přečíst povinný ticket a nešlo to. Jira dává LINĚ o změnách vědět, jen dokud LINA projekt vidí; zmeškanou změnu LINA zachytí, až někdo otevře panel nebo klikne na **Zkontrolovat znovu**.
+- Bez volby **Člověk potvrdí (klikne Pokračovat)** se proces posune sám, jakmile všechno platí — když se ticket v Jiře změní, když někdo otevře stránku, nebo při denní kontrole.
 - S ní klikne člověk na **Pokračovat**, jakmile platí všechno ostatní.
 - Lidé uvedení v [nastavení prostoru](space-settings.md) smí s důvodem **Přesto pokračovat**; důvod jde do historie s jejich jménem.
 

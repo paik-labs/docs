@@ -42,7 +42,7 @@ Stav se mění jen procesem. Úprava stránky ho nezmění.
 
 ## Dokumenty, které už neplatí
 
-Stránka, jejíž stav patří do skupiny **Neplatný**, ukazuje čtenářům nad obsahem pruh **Tento dokument už neplatí** se stavem a procesem. Čtenář ho může **Zavřít**. Díky tomu se nikdo omylem neřídí vyřazeným postupem. Pruh je informace, ne ochrana: kdo smí stránku upravovat, může ho technicky skrýt — stejně jako může změnit obsah.
+Stránka, jejíž stav patří do skupiny **Neplatný**, ukazuje čtenářům nad obsahem pruh **Tento dokument už neplatí** se stavem a procesem. Čtenář ho může **Zavřít**. Díky tomu se nikdo omylem neřídí vyřazeným postupem.
 
 ## Zkopírované stránky
 

@@ -1,6 +1,6 @@
 # Find documents by state
 
-LINA makes the [document state](document-states.md) searchable in Confluence. Four fields are available:
+LINA makes the [document state](document-states.md) searchable in Confluence. Two fields are available:
 
 | Field | Values |
 |---|---|
@@ -11,7 +11,7 @@ LINA makes the [document state](document-states.md) searchable in Confluence. Fo
 
 ## Where to search
 
-1. *Confluence advanced search* — filters *LINA document state*, *LINA state group*, *LINA process running* and *LINA process*.
+1. *Confluence advanced search* — filters *LINA document state* and *LINA state group*.
 2. *CQL in the search address:* `/wiki/search?cql=lina_state%20%3D%20%22Approved%22`
 3. The [LINA documents](macros.md#lina-documents) macro — a list on a page without writing CQL. Other macros that accept CQL work too.
 4. *The REST API* `GET /wiki/rest/api/search?cql=…` — for scripts and Automation.

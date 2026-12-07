@@ -12,7 +12,7 @@ LINA needs no setup in Jira. It creates tickets from Confluence, and reads them 
 - If the line leads to a figure with a due date, the ticket gets that *Due date* ([Due dates](due-dates.md#due-date-in-jira)).
 - When a process is ended early, its open tickets get a comment saying so.
 
-A *required* ticket holds the document until it is done. "Done" is a Jira status category set in the [space settings](space-settings.md#when-is-a-ticket-done) — by default *Done*. You close the ticket the normal Jira way; the document moves on as soon as LINA learns of it — see [The gate](concepts.md#the-gate).
+A *required* ticket holds the document until it is done. "Done" is a Jira status category set in the [space settings](space-settings.md#when-is-a-ticket-done) — by default *Done*. You close the ticket the normal Jira way; the document then moves on by itself.
 
 ## The Source document panel
 
@@ -24,7 +24,7 @@ Every ticket created by LINA has the panel *Source document* in Jira. It shows:
 - the due date,
 - what the ticket means for the document:
   - *Required: the document cannot go on while this ticket is open.*
-  - *The document waits for this ticket. Once the required tickets are done, it moves on when Jira tells LINA about the change or when someone opens the page.*
+  - *The document waits for this ticket — it goes on once the required tickets are done.*
   - *Accompanying ticket: the document does not wait for it.*
 - whether the process is finished, ended, or a later run has started.
 

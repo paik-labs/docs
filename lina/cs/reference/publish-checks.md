@@ -9,9 +9,6 @@ Hlášky říkají, co opravit. Figury a pole, o kterých mluví, popisuje [Náv
 ## Start a pravidlo startu
 
 - „‹název›“ chce termín při spuštění, ale proces startuje sám při události stránky — nikdo ho nezadá. Zvolte jiný způsob.
-- Pravidlo startu běží v prostoru ‹prostor›, ale šablona se nabízí jen v jiných prostorech — přidejte ‹prostor› do rozsahu.
-- LINA prostor ‹prostor› nevidí — nové stránky v něm by nikdy nezaznamenala. Zkontrolujte oprávnění aplikace v prostoru.
-- LINA nevidí nadřazenou stránku pravidla startu (omezená, smazaná nebo v koši) — pod ní by proces nikdy nespustila.
 - Podproces „‹název›“ chce termín při spuštění procesu, ale tento proces startuje sám při události stránky — nikdo ho nezadá.
 - Start běží při události stránky: vyberte událost a prostor.
 - Start běží při události stránky: vyberte prostor.
@@ -25,8 +22,6 @@ Hlášky říkají, co opravit. Figury a pole, o kterých mluví, popisuje [Náv
 
 ## Figury
 
-- Podproces nemůže startovat sám při události stránky — to umí jen proces.
-- Podproces „‹název›“ nemá publikovanou verzi — nejdřív ho publikujte.
 - Figura nemá název (‹druh figury›).
 - Podproces „‹název›“ nemá vybranou šablonu.
 - Podmínka „‹název›“ na nic nečeká; zaškrtněte, na co má čekat.
@@ -45,25 +40,6 @@ Hlášky říkají, co opravit. Figury a pole, o kterých mluví, popisuje [Náv
 
 - E-mailová akce „‹název›“ nemá text.
 - Akci ticketu „‹název›“ chybí: ‹pole›.
-- Jira při kontrole projektu ‹project› žádá zpomalit; publikujte znovu za minutu.
-- Jiru se nepodařilo zastihnout kvůli kontrole projektu ‹project›; publikujte znovu.
-- V projektu ‹project› sami nesmíte zakládat issues, takže je tam za vás nesmí zakládat ani tento proces.
-- Servisní účet nesmí v projektu ‹project› zakládat issues.
-- Aplikace nesmí v projektu ‹project› zakládat issues.
-- Typ „‹type›“ není v projektu ‹project› pro servisní účet dostupný.
-- Typ „‹type›“ není v projektu ‹project› pro aplikaci dostupný.
-- Ticket „‹ticket›“ v ‹project›: povinné pole „‹field›“ je prázdné.
-- Ticket „‹ticket›“ v ‹project›: povinné pole „‹field›“ má typ, který LINA zatím vyplnit neumí.
-- Ticket „‹ticket›“ v ‹project›: pole „‹field›“ na formuláři pro vytvoření ‹type› není — odeberte ho z akce na čáře.
-- Ticket „‹ticket›“ v ‹project›: přebírá termín figury, kam čára vede, ale pole Due date na formuláři pro vytvoření ‹type› není. Přidejte Due date na ten formulář v Jiře, nebo v akci na čáře zrušte kopírování termínu.
-- Ticket „‹ticket›“ v ‹project›: pole „‹field›“ má hodnotu, kterou tu Jira nenabízí — vyberte ji znovu.
-- LINA sama nevidí projekt ‹project›, takže by nepoznala, kdy jsou tickety hotové. Dejte aplikaci přístup do projektu.
-- Servisnímu účtu v projektu ‹project› chybí ‹permissions›. Bez nich tickety nedostanou odkaz na stránku nebo termín — přidejte je ve schématu oprávnění projektu.
-- Aplikaci v projektu ‹project› chybí ‹permissions›. Bez nich tickety nedostanou odkaz na stránku nebo termín — přidejte je ve schématu oprávnění projektu.
-- Jira nedovolila ověřit ‹permissions› pro vás v projektu ‹project› (bez přístupu k oprávněním projektu). Zkontrolujte, že účet projekt vidí, a publikujte znovu.
-- Jira nedovolila ověřit ‹permissions› pro servisní účet v projektu ‹project› (bez přístupu k oprávněním projektu). Zkontrolujte, že účet projekt vidí, a publikujte znovu.
-- Jira nedovolila ověřit ‹permissions› pro aplikaci v projektu ‹project› (bez přístupu k oprávněním projektu). Zkontrolujte, že účet projekt vidí, a publikujte znovu.
-- Vám v projektu ‹project› chybí ‹permissions›, takže to tam za vás nesmí dělat ani tento proces.
 
 ## Termíny a připomínky
 
@@ -90,12 +66,6 @@ Hlášky říkají, co opravit. Figury a pole, o kterých mluví, popisuje [Náv
 
 ## Servisní účet a mazání
 
-- Akce se štítky „‹název›“ nemá žádný štítek.
-- Akce se štítky „‹název›“: „‹label›“ Confluence jako štítek nepřijme (bez mezer a bez znaků : ; , . ? & [ ] ( ) # ^ * @ ! /).
-- ‹where›: příliš dlouhé nebo velké — nejvýš ‹max›.
-- ‹where›: tato hodnota není platná.
-- Proces „‹process›“: ‹text›
-- Proces se svými podprocesy má dohromady ‹size› KiB; nejvýš smí ‹max› KiB. Některý z nich zmenšete.
 - Servisní účet této šablony není na seznamu povolených servisních účtů (Konfigurace aplikace). Zvolte jiný, nebo požádejte admina Confluence, ať ho přidá.
 - Používá ho jako podproces „‹název›“.
 

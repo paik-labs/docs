@@ -33,7 +33,6 @@ Actions sit on lines, not on figures. They run when the process takes the line.
 | **Create ticket** | creates a Jira issue from a form loaded from Jira (project, issue type, fields of the create screen). The ticket links back to the page. A ticket can be *required*: then a Condition or End that waits for tickets does not let the document on until it is done. |
 | **Send e-mail** | writes a comment on the page that mentions the chosen people; Confluence e-mails them. |
 | **Set state** | sets the [document state](document-states.md), for example *Approved*. |
-| **Change labels** | adds or removes labels of the page, for example `approved`, so pages can be found and filtered by label. |
 
 Texts of actions can contain placeholders such as `{page}` or `{due}` — see [Design a process template](design-a-template.md#placeholders).
 
@@ -41,7 +40,7 @@ Texts of actions can contain placeholders such as `{page}` or `{due}` — see [D
 
 A Condition or End that waits is called a gate. LINA checks it *at the moment someone or something tries to move on*: it reads the tickets from Jira right then. If something is missing, the panel on the page says exactly what: which ticket is not done, which date has not passed.
 
-- Without **A person confirms (clicks Continue)**, LINA moves the process on once everything holds — at the moment it looks: when Jira tells it that a ticket changed, or when someone opens the LINA panel on the page. Its daily check also looks at runs whose due date has passed, and for a week at runs where it tried to read a required ticket and could not. Jira tells LINA about a change only while LINA may see the project; a change it missed is picked up when someone opens the panel or clicks **Check again**.
+- Without **A person confirms (clicks Continue)**, the process moves on by itself as soon as everything holds — when a ticket changes in Jira, when someone opens the page, or at the daily check.
 - With it, a person clicks **Continue** once everything else holds.
 - People named in the [space settings](space-settings.md) may **Continue anyway** with a reason, which goes to the history with their name.
 

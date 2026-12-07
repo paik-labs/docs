@@ -42,7 +42,7 @@ An **Automatic fork** with **Branches by** = **Document state** takes the line f
 
 ## Documents that are no longer valid
 
-A page whose state is in the group **Not valid** shows its readers a banner above the content: **This document is no longer valid**, with the state and process. Readers can **Dismiss** it. Use it so nobody follows a retired procedure by mistake. The banner is information, not protection: people who may edit the page could technically hide it — just as they can change the content.
+A page whose state is in the group **Not valid** shows its readers a banner above the content: **This document is no longer valid**, with the state and process. Readers can **Dismiss** it. Use it so nobody follows a retired procedure by mistake.
 
 ## Copied pages
 
